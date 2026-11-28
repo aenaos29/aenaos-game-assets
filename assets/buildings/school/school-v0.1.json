@@ -1,0 +1,32 @@
+{
+  "asset": "school",
+  "version": "0.1",
+  "path": "assets/buildings/school/school-v0.1.glb",
+  "bytes": 35964,
+  "sha256": "6d14df3b6279c50ef9222c7ac44a43a3c11f26b1f67b9ec677b19ce34d14b30b",
+  "triangles": 1596,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -6.460000038146973,
+      0.0,
+      -4.559999942779541
+    ],
+    [
+      6.460000038146973,
+      7.800000190734863,
+      5.159999847412109
+    ]
+  ],
+  "nominal_dimensions_m": [
+    12.6,
+    7.8,
+    8.8
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

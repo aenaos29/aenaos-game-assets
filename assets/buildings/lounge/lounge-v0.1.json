@@ -1,0 +1,32 @@
+{
+  "asset": "lounge",
+  "version": "0.1",
+  "path": "assets/buildings/lounge/lounge-v0.1.glb",
+  "bytes": 32888,
+  "sha256": "e33393ced4684416f33dabf9a17161c64da52d3187cf85c518920e4c5338ba0c",
+  "triangles": 1416,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -6.059999942779541,
+      0.0,
+      -4.260000228881836
+    ],
+    [
+      6.059999942779541,
+      5.599999904632568,
+      5.199999809265137
+    ]
+  ],
+  "nominal_dimensions_m": [
+    11.8,
+    5.6,
+    8.2
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

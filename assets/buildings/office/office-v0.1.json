@@ -1,0 +1,32 @@
+{
+  "asset": "office",
+  "version": "0.1",
+  "path": "assets/buildings/office/office-v0.1.glb",
+  "bytes": 42940,
+  "sha256": "dc340087953fe9ed45b81fc78a8ba94f992f4406872f9a6cfaa191bdfce371ea",
+  "triangles": 1932,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -6.260000228881836,
+      0.0,
+      -4.659999847412109
+    ],
+    [
+      6.260000228881836,
+      12.899999618530273,
+      5.260000228881836
+    ]
+  ],
+  "nominal_dimensions_m": [
+    12.2,
+    12,
+    9
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

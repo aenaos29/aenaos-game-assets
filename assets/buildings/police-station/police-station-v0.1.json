@@ -1,0 +1,32 @@
+{
+  "asset": "police-station",
+  "version": "0.1",
+  "path": "assets/buildings/police-station/police-station-v0.1.glb",
+  "bytes": 33648,
+  "sha256": "9ea26f4924acf8145a3fc710580ba0eb8da998ba02c9a550462e7fd6b327634f",
+  "triangles": 1452,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -6.059999942779541,
+      0.0,
+      -4.460000038146973
+    ],
+    [
+      6.059999942779541,
+      8.300000190734863,
+      5.059999942779541
+    ]
+  ],
+  "nominal_dimensions_m": [
+    11.8,
+    7.6,
+    8.6
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

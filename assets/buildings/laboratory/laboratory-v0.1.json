@@ -1,0 +1,32 @@
+{
+  "asset": "laboratory",
+  "version": "0.1",
+  "path": "assets/buildings/laboratory/laboratory-v0.1.glb",
+  "bytes": 49964,
+  "sha256": "c685b861ee38d0bffa25699cfca6a4fcd757b1aecdeb384a70889ab997e14e4a",
+  "triangles": 2280,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -6.260000228881836,
+      0.0,
+      -4.260000228881836
+    ],
+    [
+      6.260000228881836,
+      9.100000381469727,
+      4.860000133514404
+    ]
+  ],
+  "nominal_dimensions_m": [
+    12.2,
+    8.6,
+    8.2
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

@@ -1,0 +1,32 @@
+{
+  "asset": "courthouse",
+  "version": "0.1",
+  "path": "assets/buildings/courthouse/courthouse-v0.1.glb",
+  "bytes": 55748,
+  "sha256": "baed7785a5028a34df4a9dd59c5a3a564bd2927922a268cf807734cab5fcaacc",
+  "triangles": 2556,
+  "meshes": 6,
+  "bounds_m": [
+    [
+      -7.260000228881836,
+      0.0,
+      -4.960000038146973
+    ],
+    [
+      7.260000228881836,
+      9.199999809265137,
+      5.65500020980835
+    ]
+  ],
+  "nominal_dimensions_m": [
+    14.2,
+    9.2,
+    9.6
+  ],
+  "up": "+Y",
+  "front": "+Z",
+  "origin": "ground center",
+  "type": "exterior shell; visual entrance only; separate interior scene required",
+  "materials": "PBR factors, no textures",
+  "external_dependencies": false
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "asset": "police-station",
+    "version": "0.1",
+    "path": "assets/buildings/police-station/police-station-v0.1.glb",
+    "bytes": 33648,
+    "sha256": "9ea26f4924acf8145a3fc710580ba0eb8da998ba02c9a550462e7fd6b327634f",
+    "triangles": 1452,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -6.059999942779541,
+        0.0,
+        -4.460000038146973
+      ],
+      [
+        6.059999942779541,
+        8.300000190734863,
+        5.059999942779541
+      ]
+    ],
+    "nominal_dimensions_m": [
+      11.8,
+      7.6,
+      8.6
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  },
+  {
+    "asset": "laboratory",
+    "version": "0.1",
+    "path": "assets/buildings/laboratory/laboratory-v0.1.glb",
+    "bytes": 49964,
+    "sha256": "c685b861ee38d0bffa25699cfca6a4fcd757b1aecdeb384a70889ab997e14e4a",
+    "triangles": 2280,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -6.260000228881836,
+        0.0,
+        -4.260000228881836
+      ],
+      [
+        6.260000228881836,
+        9.100000381469727,
+        4.860000133514404
+      ]
+    ],
+    "nominal_dimensions_m": [
+      12.2,
+      8.6,
+      8.2
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  },
+  {
+    "asset": "office",
+    "version": "0.1",
+    "path": "assets/buildings/office/office-v0.1.glb",
+    "bytes": 42940,
+    "sha256": "dc340087953fe9ed45b81fc78a8ba94f992f4406872f9a6cfaa191bdfce371ea",
+    "triangles": 1932,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -6.260000228881836,
+        0.0,
+        -4.659999847412109
+      ],
+      [
+        6.260000228881836,
+        12.899999618530273,
+        5.260000228881836
+      ]
+    ],
+    "nominal_dimensions_m": [
+      12.2,
+      12,
+      9
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  },
+  {
+    "asset": "lounge",
+    "version": "0.1",
+    "path": "assets/buildings/lounge/lounge-v0.1.glb",
+    "bytes": 32888,
+    "sha256": "e33393ced4684416f33dabf9a17161c64da52d3187cf85c518920e4c5338ba0c",
+    "triangles": 1416,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -6.059999942779541,
+        0.0,
+        -4.260000228881836
+      ],
+      [
+        6.059999942779541,
+        5.599999904632568,
+        5.199999809265137
+      ]
+    ],
+    "nominal_dimensions_m": [
+      11.8,
+      5.6,
+      8.2
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  },
+  {
+    "asset": "school",
+    "version": "0.1",
+    "path": "assets/buildings/school/school-v0.1.glb",
+    "bytes": 35964,
+    "sha256": "6d14df3b6279c50ef9222c7ac44a43a3c11f26b1f67b9ec677b19ce34d14b30b",
+    "triangles": 1596,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -6.460000038146973,
+        0.0,
+        -4.559999942779541
+      ],
+      [
+        6.460000038146973,
+        7.800000190734863,
+        5.159999847412109
+      ]
+    ],
+    "nominal_dimensions_m": [
+      12.6,
+      7.8,
+      8.8
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  },
+  {
+    "asset": "courthouse",
+    "version": "0.1",
+    "path": "assets/buildings/courthouse/courthouse-v0.1.glb",
+    "bytes": 55748,
+    "sha256": "baed7785a5028a34df4a9dd59c5a3a564bd2927922a268cf807734cab5fcaacc",
+    "triangles": 2556,
+    "meshes": 6,
+    "bounds_m": [
+      [
+        -7.260000228881836,
+        0.0,
+        -4.960000038146973
+      ],
+      [
+        7.260000228881836,
+        9.199999809265137,
+        5.65500020980835
+      ]
+    ],
+    "nominal_dimensions_m": [
+      14.2,
+      9.2,
+      9.6
+    ],
+    "up": "+Y",
+    "front": "+Z",
+    "origin": "ground center",
+    "type": "exterior shell; visual entrance only; separate interior scene required",
+    "materials": "PBR factors, no textures",
+    "external_dependencies": false
+  }
+]
