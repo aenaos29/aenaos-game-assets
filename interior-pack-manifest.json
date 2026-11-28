@@ -1,0 +1,65 @@
+[
+  {
+    "id": "police-station",
+    "triangles": 816,
+    "meshes": 68,
+    "bytes": 38344,
+    "sha256": "8116812445bfc862f1fbf64112956957c66eca67cf9b5448fe1789979c206395",
+    "glb": "assets/interiors/police-station/police-station-interior-v0.1.glb",
+    "spec": "assets/interiors/police-station/police-station-interior-v0.1.json"
+  },
+  {
+    "id": "laboratory",
+    "triangles": 432,
+    "meshes": 36,
+    "bytes": 21004,
+    "sha256": "2754b2f0552c92968f89438d02e5e7037512bbb81e237610b38844906f78456e",
+    "glb": "assets/interiors/laboratory/laboratory-interior-v0.1.glb",
+    "spec": "assets/interiors/laboratory/laboratory-interior-v0.1.json"
+  },
+  {
+    "id": "office",
+    "triangles": 576,
+    "meshes": 48,
+    "bytes": 27664,
+    "sha256": "dd503f9d4a0819a0a9e25f7110ce731cce9efb20639152c71d407dcbc2cb7449",
+    "glb": "assets/interiors/office/office-interior-v0.1.glb",
+    "spec": "assets/interiors/office/office-interior-v0.1.json"
+  },
+  {
+    "id": "lounge",
+    "triangles": 348,
+    "meshes": 29,
+    "bytes": 16512,
+    "sha256": "4935c8b797543f42369cd73afebd6356b941e562c2999693207b10c1d3d1a421",
+    "glb": "assets/interiors/lounge/lounge-interior-v0.1.glb",
+    "spec": "assets/interiors/lounge/lounge-interior-v0.1.json"
+  },
+  {
+    "id": "school",
+    "triangles": 840,
+    "meshes": 70,
+    "bytes": 39488,
+    "sha256": "668a3d5afaa7bb3e98c98650ae21e29e8e6e7f3bf81edec1157f772d3e15ba14",
+    "glb": "assets/interiors/school/school-interior-v0.1.glb",
+    "spec": "assets/interiors/school/school-interior-v0.1.json"
+  },
+  {
+    "id": "union-cafe",
+    "triangles": 684,
+    "meshes": 57,
+    "bytes": 32268,
+    "sha256": "94e2e37abfce37c459eabcb1893b5d122ea914556cb1aa5564420cacd7f35abe",
+    "glb": "assets/interiors/union-cafe/union-cafe-interior-v0.1.glb",
+    "spec": "assets/interiors/union-cafe/union-cafe-interior-v0.1.json"
+  },
+  {
+    "id": "courthouse",
+    "triangles": 876,
+    "meshes": 73,
+    "bytes": 40812,
+    "sha256": "c798dd250f59540b8b05ee10e001df31276a0d911ab1ee0520d582f728b42c54",
+    "glb": "assets/interiors/courthouse/courthouse-interior-v0.1.glb",
+    "spec": "assets/interiors/courthouse/courthouse-interior-v0.1.json"
+  }
+]
