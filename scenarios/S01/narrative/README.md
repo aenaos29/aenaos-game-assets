@@ -1,0 +1,3 @@
+# S01 Narrative Pack v1.0
+
+Recovered narrative files copied byte-for-byte. Source is provisional, not certified final. Import into scenarios/S01/narrative/. Use split files only; do not duplicate records. W05 and W09 are archival. Map prosecution to plaintiff EMMA/LEX and defense to AENAOS/ARTHUR in UI. Use responseVariants by runtime stress band. Preserve IDs and relationships. New mathematical engine generates magnitudes; do not import legacy numeric modifiers or rules as runtime configuration. Evidence polarity discrepancies E02/E03/E08/E10 remain unresolved; block their activation until explicitly resolved. Hints and dialogue NPC content are not included. Do not invent missing content. Keep groundTruth and hidden fields out of player-facing UI.

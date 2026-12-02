@@ -1,0 +1,86 @@
+{
+  "prosecution": {
+    "opening": {
+      "gentle": {
+        "text": "Please consider the record carefully.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      },
+      "neutral": {
+        "text": "We ask the jury to assess the record on its merits.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      },
+      "aggressive": {
+        "text": "The record deserves a clear and rigorous assessment.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      }
+    },
+    "closing": {
+      "gentle": {
+        "text": "Please consider the record carefully.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      },
+      "neutral": {
+        "text": "We ask the jury to assess the record on its merits.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      },
+      "aggressive": {
+        "text": "The record deserves a clear and rigorous assessment.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      }
+    }
+  },
+  "defense": {
+    "opening": {
+      "gentle": {
+        "text": "Please consider the record carefully.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      },
+      "neutral": {
+        "text": "We ask the jury to assess the record on its merits.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      },
+      "aggressive": {
+        "text": "The record deserves a clear and rigorous assessment.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": ""
+      }
+    },
+    "closing": {
+      "gentle": {
+        "text": "Please consider the record carefully.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      },
+      "neutral": {
+        "text": "We ask the jury to assess the record on its merits.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      },
+      "aggressive": {
+        "text": "The record deserves a clear and rigorous assessment.",
+        "weight": 5,
+        "admittedRecordOnly": true,
+        "recordTemplate": "{supported_record_summary}"
+      }
+    }
+  }
+}

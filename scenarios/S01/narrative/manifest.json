@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "status": "provisional recovered narrative; not certified final",
+  "source": "S01_recovered_package.zip",
+  "activeWitnesses": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W06",
+    "W07",
+    "W08",
+    "W10",
+    "W11",
+    "W12"
+  ],
+  "archivedWitnesses": [
+    "W05",
+    "W09"
+  ],
+  "counts": {
+    "questions": 180,
+    "arguments": 180,
+    "responseVariants": 540,
+    "canonicalInferences": 90
+  },
+  "files": {
+    "case.json": "f84638dea6f008a2972b669759e25cd42c1d4ec781baa41bc0be389857d4a561",
+    "evidence.json": "715f00eba34b57ec869e9ec05a342a01cd8a0df5d85c9f487dbd8ce4c0593bfc",
+    "jury.json": "b60ca58504741fd8b56a886664db5294d18fb6370a0268f190409003c9339279",
+    "settlement.json": "e8208f23b8f4b6b7f8a3af06517123d13649bff5f46d2e2d33e94a891a908aec",
+    "speeches.json": "6d1604b6b4b693cd561a2818b78eba56317ec2cd3df2c05c9a6265ff1ced62eb",
+    "witnesses/W01.json": "86ec488e65754997a1798250ab9671fdbb425b509d29c893c2c8dbade7bb30c2",
+    "witnesses/W02.json": "b2c886963a830ac6b2f46e8e0a79d8ac8b2a42a103febc5ee505dbfd35c68695",
+    "witnesses/W03.json": "86897f9819b2cc84a990fc111e2d4c1518090a8e259b6e900bef9464d1e7a02f",
+    "witnesses/W04.json": "a5a63d0a806330bedd18ddf985d54ecb2136fce092b1246ae05445253a7cbd35",
+    "witnesses/W05.json": "51ae3a8b19f5cd8f2592b753247bc918e60fb74ffd64f7b98c8a4cd4b6a97780",
+    "witnesses/W06.json": "2436baf98e40b48f5d4756afc0dbff9254d54177598b53f195c89ca06225a505",
+    "witnesses/W07.json": "7ea665573e80efb5170a6d0f7beb8902a312480fde8d3294fefc8eff24ca9230",
+    "witnesses/W08.json": "bb12ae6926fed8178885864c7a7db2f1c002798c912bb185a5f85a424f540ab2",
+    "witnesses/W09.json": "036c87f4af17880b4df628bedf77c29e6790170165842fa54d16ef2160dea02e",
+    "witnesses/W10.json": "77985ef3ec88d8ebc309a31b1329e5b0defcb7f2b7bbe42067dbaf92fb747035",
+    "witnesses/W11.json": "8bc034011add1f2ea8817de632cf3e177ff397d280a574e93566832558eaaff0",
+    "witnesses/W12.json": "98b5405c89770fcefc6fbc9ad503e812909c5433ba59de4ccbcd665cc60514cf"
+  },
+  "legacyNumericFields": "Preserved verbatim for provenance; do not use as runtime magnitudes. Resolve polarity discrepancies explicitly."
+}

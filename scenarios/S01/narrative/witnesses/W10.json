@@ -1,0 +1,563 @@
+{
+  "witness": {
+    "id": "W10",
+    "name": "ATLAS",
+    "roomId": "lounge",
+    "interviewText": "I tested the rollback procedure. The archived build could be restored in the laboratory. The original required more device resources.",
+    "perks": [
+      "resilient",
+      "cooperative",
+      "analytical"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W10-p-1",
+      "W10-p-2",
+      "W10-p-3",
+      "W10-p-4",
+      "W10-p-5",
+      "W10-p-6",
+      "W10-p-7",
+      "W10-p-8",
+      "W10-p-9",
+      "W10-d-1",
+      "W10-d-2",
+      "W10-d-3",
+      "W10-d-4",
+      "W10-d-5",
+      "W10-d-6",
+      "W10-d-7",
+      "W10-d-8",
+      "W10-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W10-p-1",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I tested the rollback procedure?",
+      "responseVariants": {
+        "calm": "I tested the rollback procedure. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i tested the rollback procedure.",
+        "highlyPressured": "I have already stated it plainly—i tested the rollback procedure."
+      },
+      "argumentId": "A-W10-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-2",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The archived build could be restored in the laboratory?",
+      "responseVariants": {
+        "calm": "The archived build could be restored in the laboratory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the archived build could be restored in the laboratory.",
+        "highlyPressured": "I have already stated it plainly—the archived build could be restored in the laboratory."
+      },
+      "argumentId": "A-W10-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-3",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The original required more device resources?",
+      "responseVariants": {
+        "calm": "The original required more device resources. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original required more device resources.",
+        "highlyPressured": "I have already stated it plainly—the original required more device resources."
+      },
+      "argumentId": "A-W10-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-4",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The compressed build remained available?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the compressed build remained available.",
+        "pressured": "Looking closely at the record, the compressed build remained available.",
+        "highlyPressured": "Even under pressure, the record supports this: the compressed build remained available."
+      },
+      "argumentId": "A-W10-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-5",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The procedure was documented before release?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the procedure was documented before release.",
+        "pressured": "Looking closely at the record, the procedure was documented before release.",
+        "highlyPressured": "Even under pressure, the record supports this: the procedure was documented before release."
+      },
+      "argumentId": "A-W10-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-6",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The test establishes reversibility under laboratory conditions?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the test establishes reversibility under laboratory conditions.",
+        "pressured": "Looking closely at the record, the test establishes reversibility under laboratory conditions.",
+        "highlyPressured": "Even under pressure, the record supports this: the test establishes reversibility under laboratory conditions."
+      },
+      "argumentId": "A-W10-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-7",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Restoration did not recover earlier omitted text?",
+      "responseVariants": {
+        "calm": "Within my knowledge, restoration did not recover earlier omitted text.",
+        "pressured": "Let me qualify that carefully: restoration did not recover earlier omitted text.",
+        "highlyPressured": "I must stay strictly within my scope—restoration did not recover earlier omitted text."
+      },
+      "argumentId": "A-W10-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-8",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Both packages had distinct identifiers?",
+      "responseVariants": {
+        "calm": "Within my knowledge, both packages had distinct identifiers.",
+        "pressured": "Let me qualify that carefully: both packages had distinct identifiers.",
+        "highlyPressured": "I must stay strictly within my scope—both packages had distinct identifiers."
+      },
+      "argumentId": "A-W10-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-p-9",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: A user could request assistance with restoration?",
+      "responseVariants": {
+        "calm": "Within my knowledge, a user could request assistance with restoration.",
+        "pressured": "Let me qualify that carefully: a user could request assistance with restoration.",
+        "highlyPressured": "I must stay strictly within my scope—a user could request assistance with restoration."
+      },
+      "argumentId": "A-W10-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-1",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I tested the rollback procedure?",
+      "responseVariants": {
+        "calm": "I tested the rollback procedure. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i tested the rollback procedure.",
+        "highlyPressured": "I have already stated it plainly—i tested the rollback procedure."
+      },
+      "argumentId": "A-W10-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-2",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The original required more device resources?",
+      "responseVariants": {
+        "calm": "The original required more device resources. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original required more device resources.",
+        "highlyPressured": "I have already stated it plainly—the original required more device resources."
+      },
+      "argumentId": "A-W10-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-3",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The archived build could be restored in the laboratory?",
+      "responseVariants": {
+        "calm": "The archived build could be restored in the laboratory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the archived build could be restored in the laboratory.",
+        "highlyPressured": "I have already stated it plainly—the archived build could be restored in the laboratory."
+      },
+      "argumentId": "A-W10-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-4",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Restoration did not recover earlier omitted text?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—restoration did not recover earlier omitted text.",
+        "pressured": "Looking closely at the record, restoration did not recover earlier omitted text.",
+        "highlyPressured": "Even under pressure, the record supports this: restoration did not recover earlier omitted text."
+      },
+      "argumentId": "A-W10-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-5",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Both packages had distinct identifiers?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—both packages had distinct identifiers.",
+        "pressured": "Looking closely at the record, both packages had distinct identifiers.",
+        "highlyPressured": "Even under pressure, the record supports this: both packages had distinct identifiers."
+      },
+      "argumentId": "A-W10-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-6",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: A user could request assistance with restoration?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—a user could request assistance with restoration.",
+        "pressured": "Looking closely at the record, a user could request assistance with restoration.",
+        "highlyPressured": "Even under pressure, the record supports this: a user could request assistance with restoration."
+      },
+      "argumentId": "A-W10-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-7",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The compressed build remained available?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the compressed build remained available.",
+        "pressured": "Let me qualify that carefully: the compressed build remained available.",
+        "highlyPressured": "I must stay strictly within my scope—the compressed build remained available."
+      },
+      "argumentId": "A-W10-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-8",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The procedure was documented before release?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the procedure was documented before release.",
+        "pressured": "Let me qualify that carefully: the procedure was documented before release.",
+        "highlyPressured": "I must stay strictly within my scope—the procedure was documented before release."
+      },
+      "argumentId": "A-W10-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    },
+    {
+      "id": "W10-d-9",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The test establishes reversibility under laboratory conditions?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the test establishes reversibility under laboratory conditions.",
+        "pressured": "Let me qualify that carefully: the test establishes reversibility under laboratory conditions.",
+        "highlyPressured": "I must stay strictly within my scope—the test establishes reversibility under laboratory conditions."
+      },
+      "argumentId": "A-W10-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E10"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W10-p-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W10-F1",
+      "questionId": "W10-p-1",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F1",
+      "label": "I tested the rollback procedure",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W10-p-2",
+      "signedWeight": -0.5,
+      "inferenceId": "W10-F2",
+      "questionId": "W10-p-2",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F2",
+      "label": "The archived build could be restored in the laboratory",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W10-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W10-F3",
+      "questionId": "W10-p-3",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F3",
+      "label": "The original required more device resources",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W10-p-4",
+      "signedWeight": -0.7,
+      "inferenceId": "W10-F4",
+      "questionId": "W10-p-4",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W10-F4",
+      "label": "The compressed build remained available",
+      "signedEffect": -0.7
+    },
+    {
+      "id": "A-W10-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W10-F7",
+      "questionId": "W10-p-5",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W10-F7",
+      "label": "The procedure was documented before release",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W10-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W10-F9",
+      "questionId": "W10-p-6",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W10-F9",
+      "label": "The test establishes reversibility under laboratory conditions",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W10-p-7",
+      "signedWeight": 0.55,
+      "inferenceId": "W10-F5",
+      "questionId": "W10-p-7",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F5",
+      "label": "Restoration did not recover earlier omitted text",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W10-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W10-F6",
+      "questionId": "W10-p-8",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F6",
+      "label": "Both packages had distinct identifiers",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W10-p-9",
+      "signedWeight": -0.5,
+      "inferenceId": "W10-F8",
+      "questionId": "W10-p-9",
+      "witnessId": "W10",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F8",
+      "label": "A user could request assistance with restoration",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W10-d-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W10-F1",
+      "questionId": "W10-d-1",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F1",
+      "label": "I tested the rollback procedure",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W10-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W10-F3",
+      "questionId": "W10-d-2",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F3",
+      "label": "The original required more device resources",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W10-d-3",
+      "signedWeight": -0.5,
+      "inferenceId": "W10-F2",
+      "questionId": "W10-d-3",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W10-F2",
+      "label": "The archived build could be restored in the laboratory",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W10-d-4",
+      "signedWeight": 0.55,
+      "inferenceId": "W10-F5",
+      "questionId": "W10-d-4",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W10-F5",
+      "label": "Restoration did not recover earlier omitted text",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W10-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W10-F6",
+      "questionId": "W10-d-5",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W10-F6",
+      "label": "Both packages had distinct identifiers",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W10-d-6",
+      "signedWeight": -0.5,
+      "inferenceId": "W10-F8",
+      "questionId": "W10-d-6",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W10-F8",
+      "label": "A user could request assistance with restoration",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W10-d-7",
+      "signedWeight": -0.7,
+      "inferenceId": "W10-F4",
+      "questionId": "W10-d-7",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F4",
+      "label": "The compressed build remained available",
+      "signedEffect": -0.7
+    },
+    {
+      "id": "A-W10-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W10-F7",
+      "questionId": "W10-d-8",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F7",
+      "label": "The procedure was documented before release",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W10-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W10-F9",
+      "questionId": "W10-d-9",
+      "witnessId": "W10",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W10-F9",
+      "label": "The test establishes reversibility under laboratory conditions",
+      "signedEffect": 0.8
+    }
+  ]
+}

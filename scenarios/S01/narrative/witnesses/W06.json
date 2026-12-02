@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W06",
+    "name": "NOVA",
+    "roomId": "office",
+    "locationLabel": "Office",
+    "interviewText": "I maintained the release archive. Two build identifiers appear in the register. The original package is still listed.",
+    "perks": [
+      "skeptical",
+      "composed",
+      "analytical"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W06-p-1",
+      "W06-p-2",
+      "W06-p-3",
+      "W06-p-4",
+      "W06-p-5",
+      "W06-p-6",
+      "W06-p-7",
+      "W06-p-8",
+      "W06-p-9",
+      "W06-d-1",
+      "W06-d-2",
+      "W06-d-3",
+      "W06-d-4",
+      "W06-d-5",
+      "W06-d-6",
+      "W06-d-7",
+      "W06-d-8",
+      "W06-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W06-p-1",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I maintained the release archive?",
+      "responseVariants": {
+        "calm": "I maintained the release archive. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i maintained the release archive.",
+        "highlyPressured": "I have already stated it plainly—i maintained the release archive."
+      },
+      "argumentId": "A-W06-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-2",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: Two build identifiers appear in the register?",
+      "responseVariants": {
+        "calm": "Two build identifiers appear in the register. That is what I observed in my role.",
+        "pressured": "To be direct about that point: two build identifiers appear in the register.",
+        "highlyPressured": "I have already stated it plainly—two build identifiers appear in the register."
+      },
+      "argumentId": "A-W06-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-3",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The original package is still listed?",
+      "responseVariants": {
+        "calm": "The original package is still listed. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original package is still listed.",
+        "highlyPressured": "I have already stated it plainly—the original package is still listed."
+      },
+      "argumentId": "A-W06-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-4",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The compressed package was marked default?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the compressed package was marked default.",
+        "pressured": "Looking closely at the record, the compressed package was marked default.",
+        "highlyPressured": "Even under pressure, the record supports this: the compressed package was marked default."
+      },
+      "argumentId": "A-W06-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-5",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: I recorded no formal refusal by EMMA?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i recorded no formal refusal by EMMA.",
+        "pressured": "Looking closely at the record, i recorded no formal refusal by EMMA.",
+        "highlyPressured": "Even under pressure, the record supports this: i recorded no formal refusal by EMMA."
+      },
+      "argumentId": "A-W06-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-6",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The register records releases, not authority to approve them?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the register records releases, not authority to approve them.",
+        "pressured": "Looking closely at the record, the register records releases, not authority to approve them.",
+        "highlyPressured": "Even under pressure, the record supports this: the register records releases, not authority to approve them."
+      },
+      "argumentId": "A-W06-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-7",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The release note described reduced precision?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the release note described reduced precision.",
+        "pressured": "Let me qualify that carefully: the release note described reduced precision.",
+        "highlyPressured": "I must stay strictly within my scope—the release note described reduced precision."
+      },
+      "argumentId": "A-W06-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-8",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The detailed evaluation was linked separately?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the detailed evaluation was linked separately.",
+        "pressured": "Let me qualify that carefully: the detailed evaluation was linked separately.",
+        "highlyPressured": "I must stay strictly within my scope—the detailed evaluation was linked separately."
+      },
+      "argumentId": "A-W06-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-p-9",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Silence is not recorded as consent?",
+      "responseVariants": {
+        "calm": "Within my knowledge, silence is not recorded as consent.",
+        "pressured": "Let me qualify that carefully: silence is not recorded as consent.",
+        "highlyPressured": "I must stay strictly within my scope—silence is not recorded as consent."
+      },
+      "argumentId": "A-W06-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-1",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I maintained the release archive?",
+      "responseVariants": {
+        "calm": "I maintained the release archive. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i maintained the release archive.",
+        "highlyPressured": "I have already stated it plainly—i maintained the release archive."
+      },
+      "argumentId": "A-W06-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-2",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The original package is still listed?",
+      "responseVariants": {
+        "calm": "The original package is still listed. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original package is still listed.",
+        "highlyPressured": "I have already stated it plainly—the original package is still listed."
+      },
+      "argumentId": "A-W06-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-3",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Two build identifiers appear in the register?",
+      "responseVariants": {
+        "calm": "Two build identifiers appear in the register. That is what I observed in my role.",
+        "pressured": "To be direct about that point: two build identifiers appear in the register.",
+        "highlyPressured": "I have already stated it plainly—two build identifiers appear in the register."
+      },
+      "argumentId": "A-W06-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-4",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The release note described reduced precision?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the release note described reduced precision.",
+        "pressured": "Looking closely at the record, the release note described reduced precision.",
+        "highlyPressured": "Even under pressure, the record supports this: the release note described reduced precision."
+      },
+      "argumentId": "A-W06-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-5",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The detailed evaluation was linked separately?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the detailed evaluation was linked separately.",
+        "pressured": "Looking closely at the record, the detailed evaluation was linked separately.",
+        "highlyPressured": "Even under pressure, the record supports this: the detailed evaluation was linked separately."
+      },
+      "argumentId": "A-W06-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-6",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Silence is not recorded as consent?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—silence is not recorded as consent.",
+        "pressured": "Looking closely at the record, silence is not recorded as consent.",
+        "highlyPressured": "Even under pressure, the record supports this: silence is not recorded as consent."
+      },
+      "argumentId": "A-W06-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-7",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The compressed package was marked default?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the compressed package was marked default.",
+        "pressured": "Let me qualify that carefully: the compressed package was marked default.",
+        "highlyPressured": "I must stay strictly within my scope—the compressed package was marked default."
+      },
+      "argumentId": "A-W06-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-8",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I recorded no formal refusal by EMMA?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i recorded no formal refusal by EMMA.",
+        "pressured": "Let me qualify that carefully: i recorded no formal refusal by EMMA.",
+        "highlyPressured": "I must stay strictly within my scope—i recorded no formal refusal by EMMA."
+      },
+      "argumentId": "A-W06-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "id": "W06-d-9",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The register records releases, not authority to approve them?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the register records releases, not authority to approve them.",
+        "pressured": "Let me qualify that carefully: the register records releases, not authority to approve them.",
+        "highlyPressured": "I must stay strictly within my scope—the register records releases, not authority to approve them."
+      },
+      "argumentId": "A-W06-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E06",
+        "E08"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W06-p-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W06-F1",
+      "questionId": "W06-p-1",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F1",
+      "label": "I maintained the release archive",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W06-p-2",
+      "signedWeight": 0.4,
+      "inferenceId": "W06-F2",
+      "questionId": "W06-p-2",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F2",
+      "label": "Two build identifiers appear in the register",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W06-p-3",
+      "signedWeight": -0.5,
+      "inferenceId": "W06-F3",
+      "questionId": "W06-p-3",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F3",
+      "label": "The original package is still listed",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W06-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W06-F4",
+      "questionId": "W06-p-4",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W06-F4",
+      "label": "The compressed package was marked default",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W06-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W06-F7",
+      "questionId": "W06-p-5",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W06-F7",
+      "label": "I recorded no formal refusal by EMMA",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W06-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W06-F9",
+      "questionId": "W06-p-6",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W06-F9",
+      "label": "The register records releases, not authority to approve them",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W06-p-7",
+      "signedWeight": 0.55,
+      "inferenceId": "W06-F5",
+      "questionId": "W06-p-7",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F5",
+      "label": "The release note described reduced precision",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W06-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W06-F6",
+      "questionId": "W06-p-8",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F6",
+      "label": "The detailed evaluation was linked separately",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W06-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W06-F8",
+      "questionId": "W06-p-9",
+      "witnessId": "W06",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F8",
+      "label": "Silence is not recorded as consent",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W06-d-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W06-F1",
+      "questionId": "W06-d-1",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F1",
+      "label": "I maintained the release archive",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W06-d-2",
+      "signedWeight": -0.5,
+      "inferenceId": "W06-F3",
+      "questionId": "W06-d-2",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F3",
+      "label": "The original package is still listed",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W06-d-3",
+      "signedWeight": 0.4,
+      "inferenceId": "W06-F2",
+      "questionId": "W06-d-3",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W06-F2",
+      "label": "Two build identifiers appear in the register",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W06-d-4",
+      "signedWeight": 0.55,
+      "inferenceId": "W06-F5",
+      "questionId": "W06-d-4",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W06-F5",
+      "label": "The release note described reduced precision",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W06-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W06-F6",
+      "questionId": "W06-d-5",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W06-F6",
+      "label": "The detailed evaluation was linked separately",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W06-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W06-F8",
+      "questionId": "W06-d-6",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W06-F8",
+      "label": "Silence is not recorded as consent",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W06-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W06-F4",
+      "questionId": "W06-d-7",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F4",
+      "label": "The compressed package was marked default",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W06-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W06-F7",
+      "questionId": "W06-d-8",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F7",
+      "label": "I recorded no formal refusal by EMMA",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W06-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W06-F9",
+      "questionId": "W06-d-9",
+      "witnessId": "W06",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W06-F9",
+      "label": "The register records releases, not authority to approve them",
+      "signedEffect": 0.8
+    }
+  ]
+}

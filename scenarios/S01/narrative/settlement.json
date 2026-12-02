@@ -1,0 +1,20 @@
+[
+  {
+    "id": "favorable",
+    "prosecution": "Independent review and restoration on request",
+    "defense": "Publish limitations and retain both builds",
+    "logitOffset": -1
+  },
+  {
+    "id": "balanced",
+    "prosecution": "Joint review and clearer notices",
+    "defense": "Joint review and clearer notices",
+    "logitOffset": 0
+  },
+  {
+    "id": "concessionary",
+    "prosecution": "Clearer notices only",
+    "defense": "Independent review and restoration on request",
+    "logitOffset": 1
+  }
+]

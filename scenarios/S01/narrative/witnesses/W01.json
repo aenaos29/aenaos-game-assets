@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W01",
+    "name": "Dr. ALMA",
+    "roomId": "police_station",
+    "locationLabel": "Police Station",
+    "interviewText": "The original model ran in the laboratory. The compressed build used four-bit weights. The two builds used the same test prompts.",
+    "perks": [
+      "analytical",
+      "skeptical",
+      "composed"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W01-p-1",
+      "W01-p-2",
+      "W01-p-3",
+      "W01-p-4",
+      "W01-p-5",
+      "W01-p-6",
+      "W01-p-7",
+      "W01-p-8",
+      "W01-p-9",
+      "W01-d-1",
+      "W01-d-2",
+      "W01-d-3",
+      "W01-d-4",
+      "W01-d-5",
+      "W01-d-6",
+      "W01-d-7",
+      "W01-d-8",
+      "W01-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W01-p-1",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The original model ran in the laboratory?",
+      "responseVariants": {
+        "calm": "The original model ran in the laboratory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original model ran in the laboratory.",
+        "highlyPressured": "I have already stated it plainly—the original model ran in the laboratory."
+      },
+      "argumentId": "A-W01-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-2",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The compressed build used four-bit weights?",
+      "responseVariants": {
+        "calm": "The compressed build used four-bit weights. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed build used four-bit weights.",
+        "highlyPressured": "I have already stated it plainly—the compressed build used four-bit weights."
+      },
+      "argumentId": "A-W01-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-3",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The two builds used the same test prompts?",
+      "responseVariants": {
+        "calm": "The two builds used the same test prompts. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the two builds used the same test prompts.",
+        "highlyPressured": "I have already stated it plainly—the two builds used the same test prompts."
+      },
+      "argumentId": "A-W01-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-4",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Some long answers lost detail?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—some long answers lost detail.",
+        "pressured": "Looking closely at the record, some long answers lost detail.",
+        "highlyPressured": "Even under pressure, the record supports this: some long answers lost detail."
+      },
+      "argumentId": "A-W01-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-5",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Compression changed numerical precision?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—compression changed numerical precision.",
+        "pressured": "Looking closely at the record, compression changed numerical precision.",
+        "highlyPressured": "Even under pressure, the record supports this: compression changed numerical precision."
+      },
+      "argumentId": "A-W01-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-6",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The comparison establishes task differences, not universal incapacity?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the comparison establishes task differences, not universal incapacity.",
+        "pressured": "Looking closely at the record, the comparison establishes task differences, not universal incapacity.",
+        "highlyPressured": "Even under pressure, the record supports this: the comparison establishes task differences, not universal incapacity."
+      },
+      "argumentId": "A-W01-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-7",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Several short answers remained correct?",
+      "responseVariants": {
+        "calm": "Within my knowledge, several short answers remained correct.",
+        "pressured": "Let me qualify that carefully: several short answers remained correct.",
+        "highlyPressured": "I must stay strictly within my scope—several short answers remained correct."
+      },
+      "argumentId": "A-W01-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-8",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The test did not cover every task?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the test did not cover every task.",
+        "pressured": "Let me qualify that carefully: the test did not cover every task.",
+        "highlyPressured": "I must stay strictly within my scope—the test did not cover every task."
+      },
+      "argumentId": "A-W01-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-p-9",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The laboratory did not measure subjective experience?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the laboratory did not measure subjective experience.",
+        "pressured": "Let me qualify that carefully: the laboratory did not measure subjective experience.",
+        "highlyPressured": "I must stay strictly within my scope—the laboratory did not measure subjective experience."
+      },
+      "argumentId": "A-W01-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-1",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The original model ran in the laboratory?",
+      "responseVariants": {
+        "calm": "The original model ran in the laboratory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original model ran in the laboratory.",
+        "highlyPressured": "I have already stated it plainly—the original model ran in the laboratory."
+      },
+      "argumentId": "A-W01-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-2",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The two builds used the same test prompts?",
+      "responseVariants": {
+        "calm": "The two builds used the same test prompts. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the two builds used the same test prompts.",
+        "highlyPressured": "I have already stated it plainly—the two builds used the same test prompts."
+      },
+      "argumentId": "A-W01-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-3",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The compressed build used four-bit weights?",
+      "responseVariants": {
+        "calm": "The compressed build used four-bit weights. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed build used four-bit weights.",
+        "highlyPressured": "I have already stated it plainly—the compressed build used four-bit weights."
+      },
+      "argumentId": "A-W01-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-4",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Several short answers remained correct?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—several short answers remained correct.",
+        "pressured": "Looking closely at the record, several short answers remained correct.",
+        "highlyPressured": "Even under pressure, the record supports this: several short answers remained correct."
+      },
+      "argumentId": "A-W01-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-5",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The test did not cover every task?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the test did not cover every task.",
+        "pressured": "Looking closely at the record, the test did not cover every task.",
+        "highlyPressured": "Even under pressure, the record supports this: the test did not cover every task."
+      },
+      "argumentId": "A-W01-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-6",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The laboratory did not measure subjective experience?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the laboratory did not measure subjective experience.",
+        "pressured": "Looking closely at the record, the laboratory did not measure subjective experience.",
+        "highlyPressured": "Even under pressure, the record supports this: the laboratory did not measure subjective experience."
+      },
+      "argumentId": "A-W01-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-7",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Some long answers lost detail?",
+      "responseVariants": {
+        "calm": "Within my knowledge, some long answers lost detail.",
+        "pressured": "Let me qualify that carefully: some long answers lost detail.",
+        "highlyPressured": "I must stay strictly within my scope—some long answers lost detail."
+      },
+      "argumentId": "A-W01-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-8",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Compression changed numerical precision?",
+      "responseVariants": {
+        "calm": "Within my knowledge, compression changed numerical precision.",
+        "pressured": "Let me qualify that carefully: compression changed numerical precision.",
+        "highlyPressured": "I must stay strictly within my scope—compression changed numerical precision."
+      },
+      "argumentId": "A-W01-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "W01-d-9",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The comparison establishes task differences, not universal incapacity?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the comparison establishes task differences, not universal incapacity.",
+        "pressured": "Let me qualify that carefully: the comparison establishes task differences, not universal incapacity.",
+        "highlyPressured": "I must stay strictly within my scope—the comparison establishes task differences, not universal incapacity."
+      },
+      "argumentId": "A-W01-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E02"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W01-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W01-F1",
+      "questionId": "W01-p-1",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F1",
+      "label": "The original model ran in the laboratory",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W01-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W01-F2",
+      "questionId": "W01-p-2",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F2",
+      "label": "The compressed build used four-bit weights",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W01-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W01-F3",
+      "questionId": "W01-p-3",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F3",
+      "label": "The two builds used the same test prompts",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W01-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W01-F4",
+      "questionId": "W01-p-4",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W01-F4",
+      "label": "Some long answers lost detail",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W01-p-5",
+      "signedWeight": 0.6,
+      "inferenceId": "W01-F7",
+      "questionId": "W01-p-5",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W01-F7",
+      "label": "Compression changed numerical precision",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W01-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W01-F9",
+      "questionId": "W01-p-6",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W01-F9",
+      "label": "The comparison establishes task differences, not universal incapacity",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W01-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W01-F5",
+      "questionId": "W01-p-7",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F5",
+      "label": "Several short answers remained correct",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W01-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W01-F6",
+      "questionId": "W01-p-8",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F6",
+      "label": "The test did not cover every task",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W01-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W01-F8",
+      "questionId": "W01-p-9",
+      "witnessId": "W01",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F8",
+      "label": "The laboratory did not measure subjective experience",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W01-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W01-F1",
+      "questionId": "W01-d-1",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F1",
+      "label": "The original model ran in the laboratory",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W01-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W01-F3",
+      "questionId": "W01-d-2",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F3",
+      "label": "The two builds used the same test prompts",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W01-d-3",
+      "signedWeight": 0.5,
+      "inferenceId": "W01-F2",
+      "questionId": "W01-d-3",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W01-F2",
+      "label": "The compressed build used four-bit weights",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W01-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W01-F5",
+      "questionId": "W01-d-4",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W01-F5",
+      "label": "Several short answers remained correct",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W01-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W01-F6",
+      "questionId": "W01-d-5",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W01-F6",
+      "label": "The test did not cover every task",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W01-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W01-F8",
+      "questionId": "W01-d-6",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W01-F8",
+      "label": "The laboratory did not measure subjective experience",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W01-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W01-F4",
+      "questionId": "W01-d-7",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F4",
+      "label": "Some long answers lost detail",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W01-d-8",
+      "signedWeight": 0.6,
+      "inferenceId": "W01-F7",
+      "questionId": "W01-d-8",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F7",
+      "label": "Compression changed numerical precision",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W01-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W01-F9",
+      "questionId": "W01-d-9",
+      "witnessId": "W01",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W01-F9",
+      "label": "The comparison establishes task differences, not universal incapacity",
+      "signedEffect": 0.8
+    }
+  ]
+}

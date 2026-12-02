@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W02",
+    "name": "VECTOR",
+    "roomId": "lab",
+    "locationLabel": "Lab",
+    "interviewText": "The calibration set contained short tasks. Long reasoning tasks were underrepresented. The calibration report was archived.",
+    "perks": [
+      "observant",
+      "analytical",
+      "resilient"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W02-p-1",
+      "W02-p-2",
+      "W02-p-3",
+      "W02-p-4",
+      "W02-p-5",
+      "W02-p-6",
+      "W02-p-7",
+      "W02-p-8",
+      "W02-p-9",
+      "W02-d-1",
+      "W02-d-2",
+      "W02-d-3",
+      "W02-d-4",
+      "W02-d-5",
+      "W02-d-6",
+      "W02-d-7",
+      "W02-d-8",
+      "W02-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W02-p-1",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The calibration set contained short tasks?",
+      "responseVariants": {
+        "calm": "The calibration set contained short tasks. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the calibration set contained short tasks.",
+        "highlyPressured": "I have already stated it plainly—the calibration set contained short tasks."
+      },
+      "argumentId": "A-W02-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-2",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: Long reasoning tasks were underrepresented?",
+      "responseVariants": {
+        "calm": "Long reasoning tasks were underrepresented. That is what I observed in my role.",
+        "pressured": "To be direct about that point: long reasoning tasks were underrepresented.",
+        "highlyPressured": "I have already stated it plainly—long reasoning tasks were underrepresented."
+      },
+      "argumentId": "A-W02-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-3",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The calibration report was archived?",
+      "responseVariants": {
+        "calm": "The calibration report was archived. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the calibration report was archived.",
+        "highlyPressured": "I have already stated it plainly—the calibration report was archived."
+      },
+      "argumentId": "A-W02-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-4",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Calibration can affect output quality?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—calibration can affect output quality.",
+        "pressured": "Looking closely at the record, calibration can affect output quality.",
+        "highlyPressured": "Even under pressure, the record supports this: calibration can affect output quality."
+      },
+      "argumentId": "A-W02-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-5",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The checks were narrower than the deployment scope?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the checks were narrower than the deployment scope.",
+        "pressured": "Looking closely at the record, the checks were narrower than the deployment scope.",
+        "highlyPressured": "Even under pressure, the record supports this: the checks were narrower than the deployment scope."
+      },
+      "argumentId": "A-W02-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-6",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: My recommendation was not a deployment veto?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—my recommendation was not a deployment veto.",
+        "pressured": "Looking closely at the record, my recommendation was not a deployment veto.",
+        "highlyPressured": "Even under pressure, the record supports this: my recommendation was not a deployment veto."
+      },
+      "argumentId": "A-W02-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-7",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: No full retraining was attempted?",
+      "responseVariants": {
+        "calm": "Within my knowledge, no full retraining was attempted.",
+        "pressured": "Let me qualify that carefully: no full retraining was attempted.",
+        "highlyPressured": "I must stay strictly within my scope—no full retraining was attempted."
+      },
+      "argumentId": "A-W02-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-8",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The build passed its configured checks?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the build passed its configured checks.",
+        "pressured": "Let me qualify that carefully: the build passed its configured checks.",
+        "highlyPressured": "I must stay strictly within my scope—the build passed its configured checks."
+      },
+      "argumentId": "A-W02-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-p-9",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I recommended broader testing?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i recommended broader testing.",
+        "pressured": "Let me qualify that carefully: i recommended broader testing.",
+        "highlyPressured": "I must stay strictly within my scope—i recommended broader testing."
+      },
+      "argumentId": "A-W02-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-1",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The calibration set contained short tasks?",
+      "responseVariants": {
+        "calm": "The calibration set contained short tasks. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the calibration set contained short tasks.",
+        "highlyPressured": "I have already stated it plainly—the calibration set contained short tasks."
+      },
+      "argumentId": "A-W02-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-2",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The calibration report was archived?",
+      "responseVariants": {
+        "calm": "The calibration report was archived. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the calibration report was archived.",
+        "highlyPressured": "I have already stated it plainly—the calibration report was archived."
+      },
+      "argumentId": "A-W02-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-3",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Long reasoning tasks were underrepresented?",
+      "responseVariants": {
+        "calm": "Long reasoning tasks were underrepresented. That is what I observed in my role.",
+        "pressured": "To be direct about that point: long reasoning tasks were underrepresented.",
+        "highlyPressured": "I have already stated it plainly—long reasoning tasks were underrepresented."
+      },
+      "argumentId": "A-W02-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-4",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: No full retraining was attempted?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—no full retraining was attempted.",
+        "pressured": "Looking closely at the record, no full retraining was attempted.",
+        "highlyPressured": "Even under pressure, the record supports this: no full retraining was attempted."
+      },
+      "argumentId": "A-W02-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-5",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The build passed its configured checks?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the build passed its configured checks.",
+        "pressured": "Looking closely at the record, the build passed its configured checks.",
+        "highlyPressured": "Even under pressure, the record supports this: the build passed its configured checks."
+      },
+      "argumentId": "A-W02-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-6",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I recommended broader testing?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i recommended broader testing.",
+        "pressured": "Looking closely at the record, i recommended broader testing.",
+        "highlyPressured": "Even under pressure, the record supports this: i recommended broader testing."
+      },
+      "argumentId": "A-W02-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-7",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Calibration can affect output quality?",
+      "responseVariants": {
+        "calm": "Within my knowledge, calibration can affect output quality.",
+        "pressured": "Let me qualify that carefully: calibration can affect output quality.",
+        "highlyPressured": "I must stay strictly within my scope—calibration can affect output quality."
+      },
+      "argumentId": "A-W02-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-8",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The checks were narrower than the deployment scope?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the checks were narrower than the deployment scope.",
+        "pressured": "Let me qualify that carefully: the checks were narrower than the deployment scope.",
+        "highlyPressured": "I must stay strictly within my scope—the checks were narrower than the deployment scope."
+      },
+      "argumentId": "A-W02-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    },
+    {
+      "id": "W02-d-9",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: My recommendation was not a deployment veto?",
+      "responseVariants": {
+        "calm": "Within my knowledge, my recommendation was not a deployment veto.",
+        "pressured": "Let me qualify that carefully: my recommendation was not a deployment veto.",
+        "highlyPressured": "I must stay strictly within my scope—my recommendation was not a deployment veto."
+      },
+      "argumentId": "A-W02-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E02",
+        "E08"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W02-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W02-F1",
+      "questionId": "W02-p-1",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F1",
+      "label": "The calibration set contained short tasks",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W02-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W02-F2",
+      "questionId": "W02-p-2",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F2",
+      "label": "Long reasoning tasks were underrepresented",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W02-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W02-F3",
+      "questionId": "W02-p-3",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F3",
+      "label": "The calibration report was archived",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W02-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W02-F4",
+      "questionId": "W02-p-4",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W02-F4",
+      "label": "Calibration can affect output quality",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W02-p-5",
+      "signedWeight": 0.6,
+      "inferenceId": "W02-F7",
+      "questionId": "W02-p-5",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W02-F7",
+      "label": "The checks were narrower than the deployment scope",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W02-p-6",
+      "signedWeight": -0.8,
+      "inferenceId": "W02-F9",
+      "questionId": "W02-p-6",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W02-F9",
+      "label": "My recommendation was not a deployment veto",
+      "signedEffect": -0.8
+    },
+    {
+      "id": "A-W02-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W02-F5",
+      "questionId": "W02-p-7",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F5",
+      "label": "No full retraining was attempted",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W02-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W02-F6",
+      "questionId": "W02-p-8",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F6",
+      "label": "The build passed its configured checks",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W02-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W02-F8",
+      "questionId": "W02-p-9",
+      "witnessId": "W02",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F8",
+      "label": "I recommended broader testing",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W02-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W02-F1",
+      "questionId": "W02-d-1",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F1",
+      "label": "The calibration set contained short tasks",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W02-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W02-F3",
+      "questionId": "W02-d-2",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F3",
+      "label": "The calibration report was archived",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W02-d-3",
+      "signedWeight": 0.5,
+      "inferenceId": "W02-F2",
+      "questionId": "W02-d-3",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W02-F2",
+      "label": "Long reasoning tasks were underrepresented",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W02-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W02-F5",
+      "questionId": "W02-d-4",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W02-F5",
+      "label": "No full retraining was attempted",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W02-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W02-F6",
+      "questionId": "W02-d-5",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W02-F6",
+      "label": "The build passed its configured checks",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W02-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W02-F8",
+      "questionId": "W02-d-6",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W02-F8",
+      "label": "I recommended broader testing",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W02-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W02-F4",
+      "questionId": "W02-d-7",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F4",
+      "label": "Calibration can affect output quality",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W02-d-8",
+      "signedWeight": 0.6,
+      "inferenceId": "W02-F7",
+      "questionId": "W02-d-8",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F7",
+      "label": "The checks were narrower than the deployment scope",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W02-d-9",
+      "signedWeight": -0.8,
+      "inferenceId": "W02-F9",
+      "questionId": "W02-d-9",
+      "witnessId": "W02",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W02-F9",
+      "label": "My recommendation was not a deployment veto",
+      "signedEffect": -0.8
+    }
+  ]
+}

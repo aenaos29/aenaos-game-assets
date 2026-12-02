@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "label": "Comparison notebook",
+    "roomId": "lab",
+    "publicDescription": "Paired prompts and outputs include omissions and equivalent answers.",
+    "hiddenWeight": 2.2,
+    "links": [
+      {
+        "witnessId": "W01",
+        "inferenceId": "E01-W01",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W07",
+        "inferenceId": "E01-W07",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 2.2
+  },
+  {
+    "id": "E02",
+    "label": "Calibration report",
+    "roomId": "lab",
+    "publicDescription": "Short-task calibration and limited validation coverage.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W01",
+        "inferenceId": "E02-W01",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W02",
+        "inferenceId": "E02-W02",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 2
+  },
+  {
+    "id": "E03",
+    "label": "Device session log",
+    "roomId": "lab",
+    "publicDescription": "Local launch, memory limitation and repeated prompt.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W03",
+        "inferenceId": "E03-W03",
+        "signedContextEffect": -0.5
+      },
+      {
+        "witnessId": "W04",
+        "inferenceId": "E03-W04",
+        "signedContextEffect": -0.5
+      }
+    ],
+    "signedBaseEffect": -2
+  },
+  {
+    "id": "E04",
+    "label": "Resource ledger",
+    "roomId": "lab",
+    "publicDescription": "Package sizes, device costs and deployment expenses.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W04",
+        "inferenceId": "E04-W04",
+        "signedContextEffect": -0.5
+      },
+      {
+        "witnessId": "W08",
+        "inferenceId": "E04-W08",
+        "signedContextEffect": -0.5
+      }
+    ],
+    "signedBaseEffect": -2
+  },
+  {
+    "id": "E05",
+    "label": "Meeting minutes",
+    "roomId": "office",
+    "publicDescription": "Resource objectives, information request and release decision.",
+    "hiddenWeight": 2.2,
+    "links": [
+      {
+        "witnessId": "W05",
+        "inferenceId": "E05-W05",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W08",
+        "inferenceId": "E05-W08",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 2.2
+  },
+  {
+    "id": "E06",
+    "label": "Release register",
+    "roomId": "office",
+    "publicDescription": "Build identifiers, default release and linked appendix.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W05",
+        "inferenceId": "E06-W05",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W06",
+        "inferenceId": "E06-W06",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 2
+  },
+  {
+    "id": "E07",
+    "label": "Incident report",
+    "roomId": "office",
+    "publicDescription": "Observed omissions and successful responses.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W07",
+        "inferenceId": "E07-W07",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W09",
+        "inferenceId": "E07-W09",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 2
+  },
+  {
+    "id": "E08",
+    "label": "Evaluation appendix",
+    "roomId": "office",
+    "publicDescription": "Narrow checks and documented limitations.",
+    "hiddenWeight": 1.8,
+    "links": [
+      {
+        "witnessId": "W02",
+        "inferenceId": "E08-W02",
+        "signedContextEffect": 0.5
+      },
+      {
+        "witnessId": "W06",
+        "inferenceId": "E08-W06",
+        "signedContextEffect": 0.5
+      }
+    ],
+    "signedBaseEffect": 1.8
+  },
+  {
+    "id": "E09",
+    "label": "User feedback sheet",
+    "roomId": "lounge",
+    "publicDescription": "Mixed preferences and requests for detail.",
+    "hiddenWeight": 1.8,
+    "links": [
+      {
+        "witnessId": "W03",
+        "inferenceId": "E09-W03",
+        "signedContextEffect": -0.5
+      },
+      {
+        "witnessId": "W09",
+        "inferenceId": "E09-W09",
+        "signedContextEffect": -0.5
+      }
+    ],
+    "signedBaseEffect": -1.8
+  },
+  {
+    "id": "E10",
+    "label": "Rollback record",
+    "roomId": "lounge",
+    "publicDescription": "Original archive and documented laboratory restoration.",
+    "hiddenWeight": 2,
+    "links": [
+      {
+        "witnessId": "W08",
+        "inferenceId": "E10-W08",
+        "signedContextEffect": -0.5
+      },
+      {
+        "witnessId": "W10",
+        "inferenceId": "E10-W10",
+        "signedContextEffect": -0.5
+      }
+    ],
+    "signedBaseEffect": -2
+  }
+]

@@ -1,0 +1,600 @@
+{
+  "witness": {
+    "id": "W08",
+    "name": "ORION",
+    "roomId": "lounge",
+    "locationLabel": "Lounge",
+    "interviewText": "I authorized the default deployment. Device access was a stated objective. I received a summary of the evaluation.",
+    "perks": [
+      "dominant",
+      "composed",
+      "analytical"
+    ],
+    "initialStress": 20,
+    "sensitivity": "low",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W08-p-1",
+      "W08-p-2",
+      "W08-p-3",
+      "W08-p-4",
+      "W08-p-5",
+      "W08-p-6",
+      "W08-p-7",
+      "W08-p-8",
+      "W08-p-9",
+      "W08-d-1",
+      "W08-d-2",
+      "W08-d-3",
+      "W08-d-4",
+      "W08-d-5",
+      "W08-d-6",
+      "W08-d-7",
+      "W08-d-8",
+      "W08-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W08-p-1",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I authorized the default deployment?",
+      "responseVariants": {
+        "calm": "I authorized the default deployment. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i authorized the default deployment.",
+        "highlyPressured": "I have already stated it plainly—i authorized the default deployment."
+      },
+      "argumentId": "A-W08-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-2",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: Device access was a stated objective?",
+      "responseVariants": {
+        "calm": "Device access was a stated objective. That is what I observed in my role.",
+        "pressured": "To be direct about that point: device access was a stated objective.",
+        "highlyPressured": "I have already stated it plainly—device access was a stated objective."
+      },
+      "argumentId": "A-W08-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-3",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I received a summary of the evaluation?",
+      "responseVariants": {
+        "calm": "I received a summary of the evaluation. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i received a summary of the evaluation.",
+        "highlyPressured": "I have already stated it plainly—i received a summary of the evaluation."
+      },
+      "argumentId": "A-W08-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-4",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The summary mentioned limitations?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the summary mentioned limitations.",
+        "pressured": "Looking closely at the record, the summary mentioned limitations.",
+        "highlyPressured": "Even under pressure, the record supports this: the summary mentioned limitations."
+      },
+      "argumentId": "A-W08-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-5",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The archive retained the original?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the archive retained the original.",
+        "pressured": "Looking closely at the record, the archive retained the original.",
+        "highlyPressured": "Even under pressure, the record supports this: the archive retained the original."
+      },
+      "argumentId": "A-W08-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-6",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Reversibility does not erase past output differences?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—reversibility does not erase past output differences.",
+        "pressured": "Looking closely at the record, reversibility does not erase past output differences.",
+        "highlyPressured": "Even under pressure, the record supports this: reversibility does not erase past output differences."
+      },
+      "argumentId": "A-W08-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-7",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The default build was reversible?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the default build was reversible.",
+        "pressured": "Let me qualify that carefully: the default build was reversible.",
+        "highlyPressured": "I must stay strictly within my scope—the default build was reversible."
+      },
+      "argumentId": "A-W08-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-8",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I did not require a separate acknowledgement?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i did not require a separate acknowledgement.",
+        "pressured": "Let me qualify that carefully: i did not require a separate acknowledgement.",
+        "highlyPressured": "I must stay strictly within my scope—i did not require a separate acknowledgement."
+      },
+      "argumentId": "A-W08-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-p-9",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: A rollback procedure was documented?",
+      "responseVariants": {
+        "calm": "Within my knowledge, a rollback procedure was documented.",
+        "pressured": "Let me qualify that carefully: a rollback procedure was documented.",
+        "highlyPressured": "I must stay strictly within my scope—a rollback procedure was documented."
+      },
+      "argumentId": "A-W08-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-1",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I authorized the default deployment?",
+      "responseVariants": {
+        "calm": "I authorized the default deployment. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i authorized the default deployment.",
+        "highlyPressured": "I have already stated it plainly—i authorized the default deployment."
+      },
+      "argumentId": "A-W08-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-2",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I received a summary of the evaluation?",
+      "responseVariants": {
+        "calm": "I received a summary of the evaluation. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i received a summary of the evaluation.",
+        "highlyPressured": "I have already stated it plainly—i received a summary of the evaluation."
+      },
+      "argumentId": "A-W08-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-3",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Device access was a stated objective?",
+      "responseVariants": {
+        "calm": "Device access was a stated objective. That is what I observed in my role.",
+        "pressured": "To be direct about that point: device access was a stated objective.",
+        "highlyPressured": "I have already stated it plainly—device access was a stated objective."
+      },
+      "argumentId": "A-W08-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-4",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The default build was reversible?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the default build was reversible.",
+        "pressured": "Looking closely at the record, the default build was reversible.",
+        "highlyPressured": "Even under pressure, the record supports this: the default build was reversible."
+      },
+      "argumentId": "A-W08-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-5",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I did not require a separate acknowledgement?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i did not require a separate acknowledgement.",
+        "pressured": "Looking closely at the record, i did not require a separate acknowledgement.",
+        "highlyPressured": "Even under pressure, the record supports this: i did not require a separate acknowledgement."
+      },
+      "argumentId": "A-W08-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-6",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: A rollback procedure was documented?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—a rollback procedure was documented.",
+        "pressured": "Looking closely at the record, a rollback procedure was documented.",
+        "highlyPressured": "Even under pressure, the record supports this: a rollback procedure was documented."
+      },
+      "argumentId": "A-W08-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-7",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The summary mentioned limitations?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the summary mentioned limitations.",
+        "pressured": "Let me qualify that carefully: the summary mentioned limitations.",
+        "highlyPressured": "I must stay strictly within my scope—the summary mentioned limitations."
+      },
+      "argumentId": "A-W08-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-8",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The archive retained the original?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the archive retained the original.",
+        "pressured": "Let me qualify that carefully: the archive retained the original.",
+        "highlyPressured": "I must stay strictly within my scope—the archive retained the original."
+      },
+      "argumentId": "A-W08-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    },
+    {
+      "id": "W08-d-9",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Reversibility does not erase past output differences?",
+      "responseVariants": {
+        "calm": "Within my knowledge, reversibility does not erase past output differences.",
+        "pressured": "Let me qualify that carefully: reversibility does not erase past output differences.",
+        "highlyPressured": "I must stay strictly within my scope—reversibility does not erase past output differences."
+      },
+      "argumentId": "A-W08-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E04",
+        "E05",
+        "E10"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W08-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W08-F1",
+      "questionId": "W08-p-1",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F1",
+      "label": "I authorized the default deployment",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W08-p-2",
+      "signedWeight": -0.5,
+      "inferenceId": "W08-F2",
+      "questionId": "W08-p-2",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F2",
+      "label": "Device access was a stated objective",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W08-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W08-F3",
+      "questionId": "W08-p-3",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F3",
+      "label": "I received a summary of the evaluation",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W08-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W08-F4",
+      "questionId": "W08-p-4",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W08-F4",
+      "label": "The summary mentioned limitations",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W08-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W08-F7",
+      "questionId": "W08-p-5",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W08-F7",
+      "label": "The archive retained the original",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W08-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W08-F9",
+      "questionId": "W08-p-6",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W08-F9",
+      "label": "Reversibility does not erase past output differences",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W08-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W08-F5",
+      "questionId": "W08-p-7",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F5",
+      "label": "The default build was reversible",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W08-p-8",
+      "signedWeight": 0.55,
+      "inferenceId": "W08-F6",
+      "questionId": "W08-p-8",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F6",
+      "label": "I did not require a separate acknowledgement",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W08-p-9",
+      "signedWeight": -0.5,
+      "inferenceId": "W08-F8",
+      "questionId": "W08-p-9",
+      "witnessId": "W08",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F8",
+      "label": "A rollback procedure was documented",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W08-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W08-F1",
+      "questionId": "W08-d-1",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F1",
+      "label": "I authorized the default deployment",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W08-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W08-F3",
+      "questionId": "W08-d-2",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F3",
+      "label": "I received a summary of the evaluation",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W08-d-3",
+      "signedWeight": -0.5,
+      "inferenceId": "W08-F2",
+      "questionId": "W08-d-3",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W08-F2",
+      "label": "Device access was a stated objective",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W08-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W08-F5",
+      "questionId": "W08-d-4",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W08-F5",
+      "label": "The default build was reversible",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W08-d-5",
+      "signedWeight": 0.55,
+      "inferenceId": "W08-F6",
+      "questionId": "W08-d-5",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W08-F6",
+      "label": "I did not require a separate acknowledgement",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W08-d-6",
+      "signedWeight": -0.5,
+      "inferenceId": "W08-F8",
+      "questionId": "W08-d-6",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W08-F8",
+      "label": "A rollback procedure was documented",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W08-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W08-F4",
+      "questionId": "W08-d-7",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F4",
+      "label": "The summary mentioned limitations",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W08-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W08-F7",
+      "questionId": "W08-d-8",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F7",
+      "label": "The archive retained the original",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W08-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W08-F9",
+      "questionId": "W08-d-9",
+      "witnessId": "W08",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W08-F9",
+      "label": "Reversibility does not erase past output differences",
+      "signedEffect": 0.8
+    }
+  ]
+}

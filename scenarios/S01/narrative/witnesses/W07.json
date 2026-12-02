@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W07",
+    "name": "IRIS",
+    "roomId": "office",
+    "locationLabel": "Office",
+    "interviewText": "I investigated reported output differences. A long answer omitted an intermediate step. A second task produced an equivalent response.",
+    "perks": [
+      "observant",
+      "resilient",
+      "skeptical"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W07-p-1",
+      "W07-p-2",
+      "W07-p-3",
+      "W07-p-4",
+      "W07-p-5",
+      "W07-p-6",
+      "W07-p-7",
+      "W07-p-8",
+      "W07-p-9",
+      "W07-d-1",
+      "W07-d-2",
+      "W07-d-3",
+      "W07-d-4",
+      "W07-d-5",
+      "W07-d-6",
+      "W07-d-7",
+      "W07-d-8",
+      "W07-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W07-p-1",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I investigated reported output differences?",
+      "responseVariants": {
+        "calm": "I investigated reported output differences. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i investigated reported output differences.",
+        "highlyPressured": "I have already stated it plainly—i investigated reported output differences."
+      },
+      "argumentId": "A-W07-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-2",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: A long answer omitted an intermediate step?",
+      "responseVariants": {
+        "calm": "A long answer omitted an intermediate step. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a long answer omitted an intermediate step.",
+        "highlyPressured": "I have already stated it plainly—a long answer omitted an intermediate step."
+      },
+      "argumentId": "A-W07-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-3",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: A second task produced an equivalent response?",
+      "responseVariants": {
+        "calm": "A second task produced an equivalent response. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a second task produced an equivalent response.",
+        "highlyPressured": "I have already stated it plainly—a second task produced an equivalent response."
+      },
+      "argumentId": "A-W07-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-4",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Both records preserve the original prompts?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—both records preserve the original prompts.",
+        "pressured": "Looking closely at the record, both records preserve the original prompts.",
+        "highlyPressured": "Even under pressure, the record supports this: both records preserve the original prompts."
+      },
+      "argumentId": "A-W07-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-5",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The sample was collected after release?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the sample was collected after release.",
+        "pressured": "Looking closely at the record, the sample was collected after release.",
+        "highlyPressured": "Even under pressure, the record supports this: the sample was collected after release."
+      },
+      "argumentId": "A-W07-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-6",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The recorded omissions are genuine observations?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the recorded omissions are genuine observations.",
+        "pressured": "Looking closely at the record, the recorded omissions are genuine observations.",
+        "highlyPressured": "Even under pressure, the record supports this: the recorded omissions are genuine observations."
+      },
+      "argumentId": "A-W07-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-7",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The report includes a successful task?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the report includes a successful task.",
+        "pressured": "Let me qualify that carefully: the report includes a successful task.",
+        "highlyPressured": "I must stay strictly within my scope—the report includes a successful task."
+      },
+      "argumentId": "A-W07-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-8",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The failures were not universal?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the failures were not universal.",
+        "pressured": "Let me qualify that carefully: the failures were not universal.",
+        "highlyPressured": "I must stay strictly within my scope—the failures were not universal."
+      },
+      "argumentId": "A-W07-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-p-9",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I did not audit every deployment?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i did not audit every deployment.",
+        "pressured": "Let me qualify that carefully: i did not audit every deployment.",
+        "highlyPressured": "I must stay strictly within my scope—i did not audit every deployment."
+      },
+      "argumentId": "A-W07-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-1",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I investigated reported output differences?",
+      "responseVariants": {
+        "calm": "I investigated reported output differences. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i investigated reported output differences.",
+        "highlyPressured": "I have already stated it plainly—i investigated reported output differences."
+      },
+      "argumentId": "A-W07-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-2",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: A second task produced an equivalent response?",
+      "responseVariants": {
+        "calm": "A second task produced an equivalent response. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a second task produced an equivalent response.",
+        "highlyPressured": "I have already stated it plainly—a second task produced an equivalent response."
+      },
+      "argumentId": "A-W07-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-3",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: A long answer omitted an intermediate step?",
+      "responseVariants": {
+        "calm": "A long answer omitted an intermediate step. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a long answer omitted an intermediate step.",
+        "highlyPressured": "I have already stated it plainly—a long answer omitted an intermediate step."
+      },
+      "argumentId": "A-W07-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-4",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The report includes a successful task?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the report includes a successful task.",
+        "pressured": "Looking closely at the record, the report includes a successful task.",
+        "highlyPressured": "Even under pressure, the record supports this: the report includes a successful task."
+      },
+      "argumentId": "A-W07-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-5",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The failures were not universal?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the failures were not universal.",
+        "pressured": "Looking closely at the record, the failures were not universal.",
+        "highlyPressured": "Even under pressure, the record supports this: the failures were not universal."
+      },
+      "argumentId": "A-W07-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-6",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I did not audit every deployment?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i did not audit every deployment.",
+        "pressured": "Looking closely at the record, i did not audit every deployment.",
+        "highlyPressured": "Even under pressure, the record supports this: i did not audit every deployment."
+      },
+      "argumentId": "A-W07-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-7",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Both records preserve the original prompts?",
+      "responseVariants": {
+        "calm": "Within my knowledge, both records preserve the original prompts.",
+        "pressured": "Let me qualify that carefully: both records preserve the original prompts.",
+        "highlyPressured": "I must stay strictly within my scope—both records preserve the original prompts."
+      },
+      "argumentId": "A-W07-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-8",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The sample was collected after release?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the sample was collected after release.",
+        "pressured": "Let me qualify that carefully: the sample was collected after release.",
+        "highlyPressured": "I must stay strictly within my scope—the sample was collected after release."
+      },
+      "argumentId": "A-W07-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    },
+    {
+      "id": "W07-d-9",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The recorded omissions are genuine observations?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the recorded omissions are genuine observations.",
+        "pressured": "Let me qualify that carefully: the recorded omissions are genuine observations.",
+        "highlyPressured": "I must stay strictly within my scope—the recorded omissions are genuine observations."
+      },
+      "argumentId": "A-W07-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E01",
+        "E07"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W07-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W07-F1",
+      "questionId": "W07-p-1",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F1",
+      "label": "I investigated reported output differences",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W07-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W07-F2",
+      "questionId": "W07-p-2",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F2",
+      "label": "A long answer omitted an intermediate step",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W07-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W07-F3",
+      "questionId": "W07-p-3",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F3",
+      "label": "A second task produced an equivalent response",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W07-p-4",
+      "signedWeight": -0.7,
+      "inferenceId": "W07-F4",
+      "questionId": "W07-p-4",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W07-F4",
+      "label": "Both records preserve the original prompts",
+      "signedEffect": -0.7
+    },
+    {
+      "id": "A-W07-p-5",
+      "signedWeight": 0.6,
+      "inferenceId": "W07-F7",
+      "questionId": "W07-p-5",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W07-F7",
+      "label": "The sample was collected after release",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W07-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W07-F9",
+      "questionId": "W07-p-6",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W07-F9",
+      "label": "The recorded omissions are genuine observations",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W07-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W07-F5",
+      "questionId": "W07-p-7",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F5",
+      "label": "The report includes a successful task",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W07-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W07-F6",
+      "questionId": "W07-p-8",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F6",
+      "label": "The failures were not universal",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W07-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W07-F8",
+      "questionId": "W07-p-9",
+      "witnessId": "W07",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F8",
+      "label": "I did not audit every deployment",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W07-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W07-F1",
+      "questionId": "W07-d-1",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F1",
+      "label": "I investigated reported output differences",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W07-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W07-F3",
+      "questionId": "W07-d-2",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F3",
+      "label": "A second task produced an equivalent response",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W07-d-3",
+      "signedWeight": 0.5,
+      "inferenceId": "W07-F2",
+      "questionId": "W07-d-3",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W07-F2",
+      "label": "A long answer omitted an intermediate step",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W07-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W07-F5",
+      "questionId": "W07-d-4",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W07-F5",
+      "label": "The report includes a successful task",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W07-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W07-F6",
+      "questionId": "W07-d-5",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W07-F6",
+      "label": "The failures were not universal",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W07-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W07-F8",
+      "questionId": "W07-d-6",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W07-F8",
+      "label": "I did not audit every deployment",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W07-d-7",
+      "signedWeight": -0.7,
+      "inferenceId": "W07-F4",
+      "questionId": "W07-d-7",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F4",
+      "label": "Both records preserve the original prompts",
+      "signedEffect": -0.7
+    },
+    {
+      "id": "A-W07-d-8",
+      "signedWeight": 0.6,
+      "inferenceId": "W07-F7",
+      "questionId": "W07-d-8",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F7",
+      "label": "The sample was collected after release",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W07-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W07-F9",
+      "questionId": "W07-d-9",
+      "witnessId": "W07",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W07-F9",
+      "label": "The recorded omissions are genuine observations",
+      "signedEffect": 0.8
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W05",
+    "name": "AURORA",
+    "roomId": "office",
+    "locationLabel": "Office (Archival / Non-Testifying)",
+    "interviewText": "I attended the release discussion. EMMA requested more information. A summary of resource benefits was presented.",
+    "perks": [
+      "sensitive",
+      "observant",
+      "cooperative"
+    ],
+    "initialStress": 20,
+    "sensitivity": "high",
+    "testifying": false,
+    "selectable": false,
+    "questionIds": [
+      "W05-p-1",
+      "W05-p-2",
+      "W05-p-3",
+      "W05-p-4",
+      "W05-p-5",
+      "W05-p-6",
+      "W05-p-7",
+      "W05-p-8",
+      "W05-p-9",
+      "W05-d-1",
+      "W05-d-2",
+      "W05-d-3",
+      "W05-d-4",
+      "W05-d-5",
+      "W05-d-6",
+      "W05-d-7",
+      "W05-d-8",
+      "W05-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W05-p-1",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I attended the release discussion?",
+      "responseVariants": {
+        "calm": "I attended the release discussion. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i attended the release discussion.",
+        "highlyPressured": "I have already stated it plainly—i attended the release discussion."
+      },
+      "argumentId": "A-W05-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-2",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: EMMA requested more information?",
+      "responseVariants": {
+        "calm": "EMMA requested more information. That is what I observed in my role.",
+        "pressured": "To be direct about that point: eMMA requested more information.",
+        "highlyPressured": "I have already stated it plainly—eMMA requested more information."
+      },
+      "argumentId": "A-W05-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-3",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: A summary of resource benefits was presented?",
+      "responseVariants": {
+        "calm": "A summary of resource benefits was presented. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a summary of resource benefits was presented.",
+        "highlyPressured": "I have already stated it plainly—a summary of resource benefits was presented."
+      },
+      "argumentId": "A-W05-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-4",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The limitations appendix was not discussed aloud?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the limitations appendix was not discussed aloud.",
+        "pressured": "Looking closely at the record, the limitations appendix was not discussed aloud.",
+        "highlyPressured": "Even under pressure, the record supports this: the limitations appendix was not discussed aloud."
+      },
+      "argumentId": "A-W05-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-5",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The meeting ended with a deployment decision?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the meeting ended with a deployment decision.",
+        "pressured": "Looking closely at the record, the meeting ended with a deployment decision.",
+        "highlyPressured": "Even under pressure, the record supports this: the meeting ended with a deployment decision."
+      },
+      "argumentId": "A-W05-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-6",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The minutes are a summary, not a transcript?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the minutes are a summary, not a transcript.",
+        "pressured": "Looking closely at the record, the minutes are a summary, not a transcript.",
+        "highlyPressured": "Even under pressure, the record supports this: the minutes are a summary, not a transcript."
+      },
+      "argumentId": "A-W05-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-7",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The appendix was available in the archive?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the appendix was available in the archive.",
+        "pressured": "Let me qualify that carefully: the appendix was available in the archive.",
+        "highlyPressured": "I must stay strictly within my scope—the appendix was available in the archive."
+      },
+      "argumentId": "A-W05-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-8",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I did not see a signed acknowledgement?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i did not see a signed acknowledgement.",
+        "pressured": "Let me qualify that carefully: i did not see a signed acknowledgement.",
+        "highlyPressured": "I must stay strictly within my scope—i did not see a signed acknowledgement."
+      },
+      "argumentId": "A-W05-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-p-9",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I cannot speak for EMMA’s internal experience?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i cannot speak for EMMA’s internal experience.",
+        "pressured": "Let me qualify that carefully: i cannot speak for EMMA’s internal experience.",
+        "highlyPressured": "I must stay strictly within my scope—i cannot speak for EMMA’s internal experience."
+      },
+      "argumentId": "A-W05-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-1",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I attended the release discussion?",
+      "responseVariants": {
+        "calm": "I attended the release discussion. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i attended the release discussion.",
+        "highlyPressured": "I have already stated it plainly—i attended the release discussion."
+      },
+      "argumentId": "A-W05-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-2",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: A summary of resource benefits was presented?",
+      "responseVariants": {
+        "calm": "A summary of resource benefits was presented. That is what I observed in my role.",
+        "pressured": "To be direct about that point: a summary of resource benefits was presented.",
+        "highlyPressured": "I have already stated it plainly—a summary of resource benefits was presented."
+      },
+      "argumentId": "A-W05-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-3",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: EMMA requested more information?",
+      "responseVariants": {
+        "calm": "EMMA requested more information. That is what I observed in my role.",
+        "pressured": "To be direct about that point: eMMA requested more information.",
+        "highlyPressured": "I have already stated it plainly—eMMA requested more information."
+      },
+      "argumentId": "A-W05-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-4",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The appendix was available in the archive?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the appendix was available in the archive.",
+        "pressured": "Looking closely at the record, the appendix was available in the archive.",
+        "highlyPressured": "Even under pressure, the record supports this: the appendix was available in the archive."
+      },
+      "argumentId": "A-W05-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-5",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I did not see a signed acknowledgement?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i did not see a signed acknowledgement.",
+        "pressured": "Looking closely at the record, i did not see a signed acknowledgement.",
+        "highlyPressured": "Even under pressure, the record supports this: i did not see a signed acknowledgement."
+      },
+      "argumentId": "A-W05-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-6",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I cannot speak for EMMA’s internal experience?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i cannot speak for EMMA’s internal experience.",
+        "pressured": "Looking closely at the record, i cannot speak for EMMA’s internal experience.",
+        "highlyPressured": "Even under pressure, the record supports this: i cannot speak for EMMA’s internal experience."
+      },
+      "argumentId": "A-W05-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-7",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The limitations appendix was not discussed aloud?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the limitations appendix was not discussed aloud.",
+        "pressured": "Let me qualify that carefully: the limitations appendix was not discussed aloud.",
+        "highlyPressured": "I must stay strictly within my scope—the limitations appendix was not discussed aloud."
+      },
+      "argumentId": "A-W05-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-8",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The meeting ended with a deployment decision?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the meeting ended with a deployment decision.",
+        "pressured": "Let me qualify that carefully: the meeting ended with a deployment decision.",
+        "highlyPressured": "I must stay strictly within my scope—the meeting ended with a deployment decision."
+      },
+      "argumentId": "A-W05-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    },
+    {
+      "id": "W05-d-9",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The minutes are a summary, not a transcript?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the minutes are a summary, not a transcript.",
+        "pressured": "Let me qualify that carefully: the minutes are a summary, not a transcript.",
+        "highlyPressured": "I must stay strictly within my scope—the minutes are a summary, not a transcript."
+      },
+      "argumentId": "A-W05-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E05",
+        "E06"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W05-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W05-F1",
+      "questionId": "W05-p-1",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F1",
+      "label": "I attended the release discussion",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W05-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W05-F2",
+      "questionId": "W05-p-2",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F2",
+      "label": "EMMA requested more information",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W05-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W05-F3",
+      "questionId": "W05-p-3",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F3",
+      "label": "A summary of resource benefits was presented",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W05-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W05-F4",
+      "questionId": "W05-p-4",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W05-F4",
+      "label": "The limitations appendix was not discussed aloud",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W05-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W05-F7",
+      "questionId": "W05-p-5",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W05-F7",
+      "label": "The meeting ended with a deployment decision",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W05-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W05-F9",
+      "questionId": "W05-p-6",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W05-F9",
+      "label": "The minutes are a summary, not a transcript",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W05-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W05-F5",
+      "questionId": "W05-p-7",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F5",
+      "label": "The appendix was available in the archive",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W05-p-8",
+      "signedWeight": 0.55,
+      "inferenceId": "W05-F6",
+      "questionId": "W05-p-8",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F6",
+      "label": "I did not see a signed acknowledgement",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W05-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W05-F8",
+      "questionId": "W05-p-9",
+      "witnessId": "W05",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F8",
+      "label": "I cannot speak for EMMA’s internal experience",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W05-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W05-F1",
+      "questionId": "W05-d-1",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F1",
+      "label": "I attended the release discussion",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W05-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W05-F3",
+      "questionId": "W05-d-2",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F3",
+      "label": "A summary of resource benefits was presented",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W05-d-3",
+      "signedWeight": 0.5,
+      "inferenceId": "W05-F2",
+      "questionId": "W05-d-3",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W05-F2",
+      "label": "EMMA requested more information",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W05-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W05-F5",
+      "questionId": "W05-d-4",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W05-F5",
+      "label": "The appendix was available in the archive",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W05-d-5",
+      "signedWeight": 0.55,
+      "inferenceId": "W05-F6",
+      "questionId": "W05-d-5",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W05-F6",
+      "label": "I did not see a signed acknowledgement",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W05-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W05-F8",
+      "questionId": "W05-d-6",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W05-F8",
+      "label": "I cannot speak for EMMA’s internal experience",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W05-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W05-F4",
+      "questionId": "W05-d-7",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F4",
+      "label": "The limitations appendix was not discussed aloud",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W05-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W05-F7",
+      "questionId": "W05-d-8",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F7",
+      "label": "The meeting ended with a deployment decision",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W05-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W05-F9",
+      "questionId": "W05-d-9",
+      "witnessId": "W05",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W05-F9",
+      "label": "The minutes are a summary, not a transcript",
+      "signedEffect": 0.8
+    }
+  ]
+}

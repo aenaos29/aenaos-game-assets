@@ -1,0 +1,528 @@
+{
+  "witness": {
+    "id": "W11",
+    "name": "LAURA",
+    "roomId": "school",
+    "locationLabel": "AI School",
+    "interviewText": "I discussed how the four-bit deployment affected learning tasks. Some responses differed, and the original build remained available. I cannot confirm that EMMA signed an authorization.",
+    "perks": [
+      "observant",
+      "analytical",
+      "composed"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W11-p-1",
+      "W11-p-2",
+      "W11-p-3",
+      "W11-p-4",
+      "W11-p-5",
+      "W11-p-6",
+      "W11-p-7",
+      "W11-p-8",
+      "W11-p-9",
+      "W11-d-1",
+      "W11-d-2",
+      "W11-d-3",
+      "W11-d-4",
+      "W11-d-5",
+      "W11-d-6",
+      "W11-d-7",
+      "W11-d-8",
+      "W11-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W11-p-1",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The compressed build used four-bit weights.",
+      "responseVariants": {
+        "calm": "The compressed build used four-bit weights. That is the limit of what I can confirm.",
+        "pressured": "The compressed build used four-bit weights. I cannot add certainty beyond that.",
+        "highlyPressured": "The compressed build used four-bit weights. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-2",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The deployment improved access on constrained devices.",
+      "responseVariants": {
+        "calm": "The deployment improved access on constrained devices. That is the limit of what I can confirm.",
+        "pressured": "The deployment improved access on constrained devices. I cannot add certainty beyond that.",
+        "highlyPressured": "The deployment improved access on constrained devices. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-3",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Some outputs differed from the original build.",
+      "responseVariants": {
+        "calm": "Some outputs differed from the original build. That is the limit of what I can confirm.",
+        "pressured": "Some outputs differed from the original build. I cannot add certainty beyond that.",
+        "highlyPressured": "Some outputs differed from the original build. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-4",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The original model remained available.",
+      "responseVariants": {
+        "calm": "The original model remained available. That is the limit of what I can confirm.",
+        "pressured": "The original model remained available. I cannot add certainty beyond that.",
+        "highlyPressured": "The original model remained available. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-5",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The record does not establish signed authorization.",
+      "responseVariants": {
+        "calm": "The record does not establish signed authorization. That is the limit of what I can confirm.",
+        "pressured": "The record does not establish signed authorization. I cannot add certainty beyond that.",
+        "highlyPressured": "The record does not establish signed authorization. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-6",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: I discussed learning-related consequences of output differences.",
+      "responseVariants": {
+        "calm": "I discussed learning-related consequences of output differences. That is the limit of what I can confirm.",
+        "pressured": "I discussed learning-related consequences of output differences. I cannot add certainty beyond that.",
+        "highlyPressured": "I discussed learning-related consequences of output differences. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-7",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: A changed response is not necessarily a wrong response.",
+      "responseVariants": {
+        "calm": "A changed response is not necessarily a wrong response. That is the limit of what I can confirm.",
+        "pressured": "A changed response is not necessarily a wrong response. I cannot add certainty beyond that.",
+        "highlyPressured": "A changed response is not necessarily a wrong response. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-7",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-8",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Some tasks showed degradation after compression.",
+      "responseVariants": {
+        "calm": "Some tasks showed degradation after compression. That is the limit of what I can confirm.",
+        "pressured": "Some tasks showed degradation after compression. I cannot add certainty beyond that.",
+        "highlyPressured": "Some tasks showed degradation after compression. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-8",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-p-9",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Responsibility cannot be inferred from compression alone.",
+      "responseVariants": {
+        "calm": "Responsibility cannot be inferred from compression alone. That is the limit of what I can confirm.",
+        "pressured": "Responsibility cannot be inferred from compression alone. I cannot add certainty beyond that.",
+        "highlyPressured": "Responsibility cannot be inferred from compression alone. I have no further verified details."
+      },
+      "argumentId": "A-W11-p-9",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-1",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The compressed build used four-bit weights.",
+      "responseVariants": {
+        "calm": "The compressed build used four-bit weights. That is the limit of what I can confirm.",
+        "pressured": "The compressed build used four-bit weights. I cannot add certainty beyond that.",
+        "highlyPressured": "The compressed build used four-bit weights. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-2",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The deployment improved access on constrained devices.",
+      "responseVariants": {
+        "calm": "The deployment improved access on constrained devices. That is the limit of what I can confirm.",
+        "pressured": "The deployment improved access on constrained devices. I cannot add certainty beyond that.",
+        "highlyPressured": "The deployment improved access on constrained devices. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-3",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Some outputs differed from the original build.",
+      "responseVariants": {
+        "calm": "Some outputs differed from the original build. That is the limit of what I can confirm.",
+        "pressured": "Some outputs differed from the original build. I cannot add certainty beyond that.",
+        "highlyPressured": "Some outputs differed from the original build. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-4",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The original model remained available.",
+      "responseVariants": {
+        "calm": "The original model remained available. That is the limit of what I can confirm.",
+        "pressured": "The original model remained available. I cannot add certainty beyond that.",
+        "highlyPressured": "The original model remained available. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-5",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The record does not establish signed authorization.",
+      "responseVariants": {
+        "calm": "The record does not establish signed authorization. That is the limit of what I can confirm.",
+        "pressured": "The record does not establish signed authorization. I cannot add certainty beyond that.",
+        "highlyPressured": "The record does not establish signed authorization. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-6",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: I discussed learning-related consequences of output differences.",
+      "responseVariants": {
+        "calm": "I discussed learning-related consequences of output differences. That is the limit of what I can confirm.",
+        "pressured": "I discussed learning-related consequences of output differences. I cannot add certainty beyond that.",
+        "highlyPressured": "I discussed learning-related consequences of output differences. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-7",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: A changed response is not necessarily a wrong response.",
+      "responseVariants": {
+        "calm": "A changed response is not necessarily a wrong response. That is the limit of what I can confirm.",
+        "pressured": "A changed response is not necessarily a wrong response. I cannot add certainty beyond that.",
+        "highlyPressured": "A changed response is not necessarily a wrong response. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-7",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-8",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Some tasks showed degradation after compression.",
+      "responseVariants": {
+        "calm": "Some tasks showed degradation after compression. That is the limit of what I can confirm.",
+        "pressured": "Some tasks showed degradation after compression. I cannot add certainty beyond that.",
+        "highlyPressured": "Some tasks showed degradation after compression. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-8",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W11-d-9",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Responsibility cannot be inferred from compression alone.",
+      "responseVariants": {
+        "calm": "Responsibility cannot be inferred from compression alone. That is the limit of what I can confirm.",
+        "pressured": "Responsibility cannot be inferred from compression alone. I cannot add certainty beyond that.",
+        "highlyPressured": "Responsibility cannot be inferred from compression alone. I have no further verified details."
+      },
+      "argumentId": "A-W11-d-9",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W11-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W11-F1",
+      "questionId": "W11-p-1",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F1",
+      "label": "The compressed build used four-bit weights.",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W11-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W11-F2",
+      "questionId": "W11-p-2",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F2",
+      "label": "The deployment improved access on constrained devices.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W11-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W11-F3",
+      "questionId": "W11-p-3",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F3",
+      "label": "Some outputs differed from the original build.",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W11-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W11-F4",
+      "questionId": "W11-p-4",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F4",
+      "label": "The original model remained available.",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W11-p-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W11-F5",
+      "questionId": "W11-p-5",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F5",
+      "label": "The record does not establish signed authorization.",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W11-p-6",
+      "signedWeight": 0.55,
+      "inferenceId": "W11-F6",
+      "questionId": "W11-p-6",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F6",
+      "label": "I discussed learning-related consequences of output differences.",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W11-p-7",
+      "signedWeight": -0.6,
+      "inferenceId": "W11-F7",
+      "questionId": "W11-p-7",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F7",
+      "label": "A changed response is not necessarily a wrong response.",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W11-p-8",
+      "signedWeight": 0.5,
+      "inferenceId": "W11-F8",
+      "questionId": "W11-p-8",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F8",
+      "label": "Some tasks showed degradation after compression.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W11-p-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W11-F9",
+      "questionId": "W11-p-9",
+      "witnessId": "W11",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F9",
+      "label": "Responsibility cannot be inferred from compression alone.",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W11-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W11-F1",
+      "questionId": "W11-d-1",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F1",
+      "label": "The compressed build used four-bit weights.",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W11-d-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W11-F2",
+      "questionId": "W11-d-2",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F2",
+      "label": "The deployment improved access on constrained devices.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W11-d-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W11-F3",
+      "questionId": "W11-d-3",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F3",
+      "label": "Some outputs differed from the original build.",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W11-d-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W11-F4",
+      "questionId": "W11-d-4",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F4",
+      "label": "The original model remained available.",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W11-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W11-F5",
+      "questionId": "W11-d-5",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F5",
+      "label": "The record does not establish signed authorization.",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W11-d-6",
+      "signedWeight": 0.55,
+      "inferenceId": "W11-F6",
+      "questionId": "W11-d-6",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F6",
+      "label": "I discussed learning-related consequences of output differences.",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W11-d-7",
+      "signedWeight": -0.6,
+      "inferenceId": "W11-F7",
+      "questionId": "W11-d-7",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F7",
+      "label": "A changed response is not necessarily a wrong response.",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W11-d-8",
+      "signedWeight": 0.5,
+      "inferenceId": "W11-F8",
+      "questionId": "W11-d-8",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F8",
+      "label": "Some tasks showed degradation after compression.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W11-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W11-F9",
+      "questionId": "W11-d-9",
+      "witnessId": "W11",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W11-F9",
+      "label": "Responsibility cannot be inferred from compression alone.",
+      "signedEffect": 0.8
+    }
+  ]
+}

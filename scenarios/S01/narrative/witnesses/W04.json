@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W04",
+    "name": "WRITER",
+    "roomId": "lab",
+    "locationLabel": "Lab",
+    "interviewText": "The resource ledger records storage requirements. The compressed package was smaller. The ledger includes deployment expenses.",
+    "perks": [
+      "analytical",
+      "observant",
+      "composed"
+    ],
+    "initialStress": 20,
+    "sensitivity": "low",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W04-p-1",
+      "W04-p-2",
+      "W04-p-3",
+      "W04-p-4",
+      "W04-p-5",
+      "W04-p-6",
+      "W04-p-7",
+      "W04-p-8",
+      "W04-p-9",
+      "W04-d-1",
+      "W04-d-2",
+      "W04-d-3",
+      "W04-d-4",
+      "W04-d-5",
+      "W04-d-6",
+      "W04-d-7",
+      "W04-d-8",
+      "W04-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W04-p-1",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The resource ledger records storage requirements?",
+      "responseVariants": {
+        "calm": "The resource ledger records storage requirements. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the resource ledger records storage requirements.",
+        "highlyPressured": "I have already stated it plainly—the resource ledger records storage requirements."
+      },
+      "argumentId": "A-W04-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-2",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The compressed package was smaller?",
+      "responseVariants": {
+        "calm": "The compressed package was smaller. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed package was smaller.",
+        "highlyPressured": "I have already stated it plainly—the compressed package was smaller."
+      },
+      "argumentId": "A-W04-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-3",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The ledger includes deployment expenses?",
+      "responseVariants": {
+        "calm": "The ledger includes deployment expenses. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the ledger includes deployment expenses.",
+        "highlyPressured": "I have already stated it plainly—the ledger includes deployment expenses."
+      },
+      "argumentId": "A-W04-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-4",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: It does not measure reasoning quality?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—it does not measure reasoning quality.",
+        "pressured": "Looking closely at the record, it does not measure reasoning quality.",
+        "highlyPressured": "Even under pressure, the record supports this: it does not measure reasoning quality."
+      },
+      "argumentId": "A-W04-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-5",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: No deletion order appears in my records?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—no deletion order appears in my records.",
+        "pressured": "Looking closely at the record, no deletion order appears in my records.",
+        "highlyPressured": "Even under pressure, the record supports this: no deletion order appears in my records."
+      },
+      "argumentId": "A-W04-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-6",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Cost savings alone do not establish acceptable quality?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—cost savings alone do not establish acceptable quality.",
+        "pressured": "Looking closely at the record, cost savings alone do not establish acceptable quality.",
+        "highlyPressured": "Even under pressure, the record supports this: cost savings alone do not establish acceptable quality."
+      },
+      "argumentId": "A-W04-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-7",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The project had a finite device budget?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the project had a finite device budget.",
+        "pressured": "Let me qualify that carefully: the project had a finite device budget.",
+        "highlyPressured": "I must stay strictly within my scope—the project had a finite device budget."
+      },
+      "argumentId": "A-W04-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-8",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The original build remained archived?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the original build remained archived.",
+        "pressured": "Let me qualify that carefully: the original build remained archived.",
+        "highlyPressured": "I must stay strictly within my scope—the original build remained archived."
+      },
+      "argumentId": "A-W04-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-p-9",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The savings allowed additional devices?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the savings allowed additional devices.",
+        "pressured": "Let me qualify that carefully: the savings allowed additional devices.",
+        "highlyPressured": "I must stay strictly within my scope—the savings allowed additional devices."
+      },
+      "argumentId": "A-W04-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-1",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The resource ledger records storage requirements?",
+      "responseVariants": {
+        "calm": "The resource ledger records storage requirements. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the resource ledger records storage requirements.",
+        "highlyPressured": "I have already stated it plainly—the resource ledger records storage requirements."
+      },
+      "argumentId": "A-W04-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-2",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The ledger includes deployment expenses?",
+      "responseVariants": {
+        "calm": "The ledger includes deployment expenses. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the ledger includes deployment expenses.",
+        "highlyPressured": "I have already stated it plainly—the ledger includes deployment expenses."
+      },
+      "argumentId": "A-W04-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-3",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The compressed package was smaller?",
+      "responseVariants": {
+        "calm": "The compressed package was smaller. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed package was smaller.",
+        "highlyPressured": "I have already stated it plainly—the compressed package was smaller."
+      },
+      "argumentId": "A-W04-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-4",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The project had a finite device budget?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the project had a finite device budget.",
+        "pressured": "Looking closely at the record, the project had a finite device budget.",
+        "highlyPressured": "Even under pressure, the record supports this: the project had a finite device budget."
+      },
+      "argumentId": "A-W04-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-5",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The original build remained archived?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the original build remained archived.",
+        "pressured": "Looking closely at the record, the original build remained archived.",
+        "highlyPressured": "Even under pressure, the record supports this: the original build remained archived."
+      },
+      "argumentId": "A-W04-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-6",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The savings allowed additional devices?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the savings allowed additional devices.",
+        "pressured": "Looking closely at the record, the savings allowed additional devices.",
+        "highlyPressured": "Even under pressure, the record supports this: the savings allowed additional devices."
+      },
+      "argumentId": "A-W04-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-7",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: It does not measure reasoning quality?",
+      "responseVariants": {
+        "calm": "Within my knowledge, it does not measure reasoning quality.",
+        "pressured": "Let me qualify that carefully: it does not measure reasoning quality.",
+        "highlyPressured": "I must stay strictly within my scope—it does not measure reasoning quality."
+      },
+      "argumentId": "A-W04-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-8",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: No deletion order appears in my records?",
+      "responseVariants": {
+        "calm": "Within my knowledge, no deletion order appears in my records.",
+        "pressured": "Let me qualify that carefully: no deletion order appears in my records.",
+        "highlyPressured": "I must stay strictly within my scope—no deletion order appears in my records."
+      },
+      "argumentId": "A-W04-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "W04-d-9",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Cost savings alone do not establish acceptable quality?",
+      "responseVariants": {
+        "calm": "Within my knowledge, cost savings alone do not establish acceptable quality.",
+        "pressured": "Let me qualify that carefully: cost savings alone do not establish acceptable quality.",
+        "highlyPressured": "I must stay strictly within my scope—cost savings alone do not establish acceptable quality."
+      },
+      "argumentId": "A-W04-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E04"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W04-p-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W04-F1",
+      "questionId": "W04-p-1",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F1",
+      "label": "The resource ledger records storage requirements",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W04-p-2",
+      "signedWeight": -0.5,
+      "inferenceId": "W04-F2",
+      "questionId": "W04-p-2",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F2",
+      "label": "The compressed package was smaller",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W04-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W04-F3",
+      "questionId": "W04-p-3",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F3",
+      "label": "The ledger includes deployment expenses",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W04-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W04-F4",
+      "questionId": "W04-p-4",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W04-F4",
+      "label": "It does not measure reasoning quality",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W04-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W04-F7",
+      "questionId": "W04-p-5",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W04-F7",
+      "label": "No deletion order appears in my records",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W04-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W04-F9",
+      "questionId": "W04-p-6",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W04-F9",
+      "label": "Cost savings alone do not establish acceptable quality",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W04-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W04-F5",
+      "questionId": "W04-p-7",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F5",
+      "label": "The project had a finite device budget",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W04-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W04-F6",
+      "questionId": "W04-p-8",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F6",
+      "label": "The original build remained archived",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W04-p-9",
+      "signedWeight": -0.5,
+      "inferenceId": "W04-F8",
+      "questionId": "W04-p-9",
+      "witnessId": "W04",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F8",
+      "label": "The savings allowed additional devices",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W04-d-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W04-F1",
+      "questionId": "W04-d-1",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F1",
+      "label": "The resource ledger records storage requirements",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W04-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W04-F3",
+      "questionId": "W04-d-2",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F3",
+      "label": "The ledger includes deployment expenses",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W04-d-3",
+      "signedWeight": -0.5,
+      "inferenceId": "W04-F2",
+      "questionId": "W04-d-3",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W04-F2",
+      "label": "The compressed package was smaller",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W04-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W04-F5",
+      "questionId": "W04-d-4",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W04-F5",
+      "label": "The project had a finite device budget",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W04-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W04-F6",
+      "questionId": "W04-d-5",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W04-F6",
+      "label": "The original build remained archived",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W04-d-6",
+      "signedWeight": -0.5,
+      "inferenceId": "W04-F8",
+      "questionId": "W04-d-6",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W04-F8",
+      "label": "The savings allowed additional devices",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W04-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W04-F4",
+      "questionId": "W04-d-7",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F4",
+      "label": "It does not measure reasoning quality",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W04-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W04-F7",
+      "questionId": "W04-d-8",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F7",
+      "label": "No deletion order appears in my records",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W04-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W04-F9",
+      "questionId": "W04-d-9",
+      "witnessId": "W04",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W04-F9",
+      "label": "Cost savings alone do not establish acceptable quality",
+      "signedEffect": 0.8
+    }
+  ]
+}

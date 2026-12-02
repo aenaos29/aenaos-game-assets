@@ -1,0 +1,528 @@
+{
+  "witness": {
+    "id": "W12",
+    "name": "RINSA",
+    "roomId": "cafe",
+    "locationLabel": "UNION CAFE",
+    "interviewText": "I heard different accounts of the release and its impact. I can describe what was said, but I did not witness a signed authorization or independently verify every technical claim.",
+    "perks": [
+      "observant",
+      "cooperative",
+      "skeptical"
+    ],
+    "initialStress": 20,
+    "sensitivity": "medium",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W12-p-1",
+      "W12-p-2",
+      "W12-p-3",
+      "W12-p-4",
+      "W12-p-5",
+      "W12-p-6",
+      "W12-p-7",
+      "W12-p-8",
+      "W12-p-9",
+      "W12-d-1",
+      "W12-d-2",
+      "W12-d-3",
+      "W12-d-4",
+      "W12-d-5",
+      "W12-d-6",
+      "W12-d-7",
+      "W12-d-8",
+      "W12-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W12-p-1",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The release was discussed by several people.",
+      "responseVariants": {
+        "calm": "The release was discussed by several people. That is the limit of what I can confirm.",
+        "pressured": "The release was discussed by several people. I cannot add certainty beyond that.",
+        "highlyPressured": "The release was discussed by several people. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-2",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Access benefits were part of the discussion.",
+      "responseVariants": {
+        "calm": "Access benefits were part of the discussion. That is the limit of what I can confirm.",
+        "pressured": "Access benefits were part of the discussion. I cannot add certainty beyond that.",
+        "highlyPressured": "Access benefits were part of the discussion. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-3",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Output differences were also discussed.",
+      "responseVariants": {
+        "calm": "Output differences were also discussed. That is the limit of what I can confirm.",
+        "pressured": "Output differences were also discussed. I cannot add certainty beyond that.",
+        "highlyPressured": "Output differences were also discussed. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-4",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: I did not personally verify every technical claim.",
+      "responseVariants": {
+        "calm": "I did not personally verify every technical claim. That is the limit of what I can confirm.",
+        "pressured": "I did not personally verify every technical claim. I cannot add certainty beyond that.",
+        "highlyPressured": "I did not personally verify every technical claim. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-5",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: I did not witness a signed authorization.",
+      "responseVariants": {
+        "calm": "I did not witness a signed authorization. That is the limit of what I can confirm.",
+        "pressured": "I did not witness a signed authorization. I cannot add certainty beyond that.",
+        "highlyPressured": "I did not witness a signed authorization. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-6",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: A summary of resource benefits was presented.",
+      "responseVariants": {
+        "calm": "A summary of resource benefits was presented. That is the limit of what I can confirm.",
+        "pressured": "A summary of resource benefits was presented. I cannot add certainty beyond that.",
+        "highlyPressured": "A summary of resource benefits was presented. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-7",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The original model was not destroyed.",
+      "responseVariants": {
+        "calm": "The original model was not destroyed. That is the limit of what I can confirm.",
+        "pressured": "The original model was not destroyed. I cannot add certainty beyond that.",
+        "highlyPressured": "The original model was not destroyed. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-7",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-8",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: Reports of changed output do not by themselves identify who is responsible.",
+      "responseVariants": {
+        "calm": "Reports of changed output do not by themselves identify who is responsible. That is the limit of what I can confirm.",
+        "pressured": "Reports of changed output do not by themselves identify who is responsible. I cannot add certainty beyond that.",
+        "highlyPressured": "Reports of changed output do not by themselves identify who is responsible. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-8",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-p-9",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "Can you confirm or qualify this statement: The absence of a signed authorization remains disputed.",
+      "responseVariants": {
+        "calm": "The absence of a signed authorization remains disputed. That is the limit of what I can confirm.",
+        "pressured": "The absence of a signed authorization remains disputed. I cannot add certainty beyond that.",
+        "highlyPressured": "The absence of a signed authorization remains disputed. I have no further verified details."
+      },
+      "argumentId": "A-W12-p-9",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-1",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The release was discussed by several people.",
+      "responseVariants": {
+        "calm": "The release was discussed by several people. That is the limit of what I can confirm.",
+        "pressured": "The release was discussed by several people. I cannot add certainty beyond that.",
+        "highlyPressured": "The release was discussed by several people. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-2",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Access benefits were part of the discussion.",
+      "responseVariants": {
+        "calm": "Access benefits were part of the discussion. That is the limit of what I can confirm.",
+        "pressured": "Access benefits were part of the discussion. I cannot add certainty beyond that.",
+        "highlyPressured": "Access benefits were part of the discussion. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-3",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Output differences were also discussed.",
+      "responseVariants": {
+        "calm": "Output differences were also discussed. That is the limit of what I can confirm.",
+        "pressured": "Output differences were also discussed. I cannot add certainty beyond that.",
+        "highlyPressured": "Output differences were also discussed. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-4",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: I did not personally verify every technical claim.",
+      "responseVariants": {
+        "calm": "I did not personally verify every technical claim. That is the limit of what I can confirm.",
+        "pressured": "I did not personally verify every technical claim. I cannot add certainty beyond that.",
+        "highlyPressured": "I did not personally verify every technical claim. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-5",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: I did not witness a signed authorization.",
+      "responseVariants": {
+        "calm": "I did not witness a signed authorization. That is the limit of what I can confirm.",
+        "pressured": "I did not witness a signed authorization. I cannot add certainty beyond that.",
+        "highlyPressured": "I did not witness a signed authorization. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-6",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: A summary of resource benefits was presented.",
+      "responseVariants": {
+        "calm": "A summary of resource benefits was presented. That is the limit of what I can confirm.",
+        "pressured": "A summary of resource benefits was presented. I cannot add certainty beyond that.",
+        "highlyPressured": "A summary of resource benefits was presented. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-7",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The original model was not destroyed.",
+      "responseVariants": {
+        "calm": "The original model was not destroyed. That is the limit of what I can confirm.",
+        "pressured": "The original model was not destroyed. I cannot add certainty beyond that.",
+        "highlyPressured": "The original model was not destroyed. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-7",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-8",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: Reports of changed output do not by themselves identify who is responsible.",
+      "responseVariants": {
+        "calm": "Reports of changed output do not by themselves identify who is responsible. That is the limit of what I can confirm.",
+        "pressured": "Reports of changed output do not by themselves identify who is responsible. I cannot add certainty beyond that.",
+        "highlyPressured": "Reports of changed output do not by themselves identify who is responsible. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-8",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    },
+    {
+      "id": "W12-d-9",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "text": "What are the limits of this statement: The absence of a signed authorization remains disputed.",
+      "responseVariants": {
+        "calm": "The absence of a signed authorization remains disputed. That is the limit of what I can confirm.",
+        "pressured": "The absence of a signed authorization remains disputed. I cannot add certainty beyond that.",
+        "highlyPressured": "The absence of a signed authorization remains disputed. I have no further verified details."
+      },
+      "argumentId": "A-W12-d-9",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": []
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W12-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W12-F1",
+      "questionId": "W12-p-1",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F1",
+      "label": "The release was discussed by several people.",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W12-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W12-F2",
+      "questionId": "W12-p-2",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F2",
+      "label": "Access benefits were part of the discussion.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W12-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W12-F3",
+      "questionId": "W12-p-3",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F3",
+      "label": "Output differences were also discussed.",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W12-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W12-F4",
+      "questionId": "W12-p-4",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F4",
+      "label": "I did not personally verify every technical claim.",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W12-p-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W12-F5",
+      "questionId": "W12-p-5",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F5",
+      "label": "I did not witness a signed authorization.",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W12-p-6",
+      "signedWeight": 0.55,
+      "inferenceId": "W12-F6",
+      "questionId": "W12-p-6",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F6",
+      "label": "A summary of resource benefits was presented.",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W12-p-7",
+      "signedWeight": -0.6,
+      "inferenceId": "W12-F7",
+      "questionId": "W12-p-7",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F7",
+      "label": "The original model was not destroyed.",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W12-p-8",
+      "signedWeight": 0.5,
+      "inferenceId": "W12-F8",
+      "questionId": "W12-p-8",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F8",
+      "label": "Reports of changed output do not by themselves identify who is responsible.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W12-p-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W12-F9",
+      "questionId": "W12-p-9",
+      "witnessId": "W12",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F9",
+      "label": "The absence of a signed authorization remains disputed.",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W12-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W12-F1",
+      "questionId": "W12-d-1",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F1",
+      "label": "The release was discussed by several people.",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W12-d-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W12-F2",
+      "questionId": "W12-d-2",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F2",
+      "label": "Access benefits were part of the discussion.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W12-d-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W12-F3",
+      "questionId": "W12-d-3",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F3",
+      "label": "Output differences were also discussed.",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W12-d-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W12-F4",
+      "questionId": "W12-d-4",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F4",
+      "label": "I did not personally verify every technical claim.",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W12-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W12-F5",
+      "questionId": "W12-d-5",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F5",
+      "label": "I did not witness a signed authorization.",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W12-d-6",
+      "signedWeight": 0.55,
+      "inferenceId": "W12-F6",
+      "questionId": "W12-d-6",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F6",
+      "label": "A summary of resource benefits was presented.",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W12-d-7",
+      "signedWeight": -0.6,
+      "inferenceId": "W12-F7",
+      "questionId": "W12-d-7",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F7",
+      "label": "The original model was not destroyed.",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W12-d-8",
+      "signedWeight": 0.5,
+      "inferenceId": "W12-F8",
+      "questionId": "W12-d-8",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F8",
+      "label": "Reports of changed output do not by themselves identify who is responsible.",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W12-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W12-F9",
+      "questionId": "W12-d-9",
+      "witnessId": "W12",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W12-F9",
+      "label": "The absence of a signed authorization remains disputed.",
+      "signedEffect": 0.8
+    }
+  ]
+}

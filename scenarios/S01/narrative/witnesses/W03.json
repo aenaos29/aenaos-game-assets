@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W03",
+    "name": "JUNIOR",
+    "roomId": "lab",
+    "locationLabel": "Lab",
+    "interviewText": "I used EMMA on a personal device. The original build would not fit available memory. The compressed build opened successfully.",
+    "perks": [
+      "nervous",
+      "cooperative",
+      "sensitive"
+    ],
+    "initialStress": 20,
+    "sensitivity": "high",
+    "testifying": true,
+    "selectable": true,
+    "questionIds": [
+      "W03-p-1",
+      "W03-p-2",
+      "W03-p-3",
+      "W03-p-4",
+      "W03-p-5",
+      "W03-p-6",
+      "W03-p-7",
+      "W03-p-8",
+      "W03-p-9",
+      "W03-d-1",
+      "W03-d-2",
+      "W03-d-3",
+      "W03-d-4",
+      "W03-d-5",
+      "W03-d-6",
+      "W03-d-7",
+      "W03-d-8",
+      "W03-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W03-p-1",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I used EMMA on a personal device?",
+      "responseVariants": {
+        "calm": "I used EMMA on a personal device. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i used EMMA on a personal device.",
+        "highlyPressured": "I have already stated it plainly—i used EMMA on a personal device."
+      },
+      "argumentId": "A-W03-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-2",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The original build would not fit available memory?",
+      "responseVariants": {
+        "calm": "The original build would not fit available memory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original build would not fit available memory.",
+        "highlyPressured": "I have already stated it plainly—the original build would not fit available memory."
+      },
+      "argumentId": "A-W03-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-3",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The compressed build opened successfully?",
+      "responseVariants": {
+        "calm": "The compressed build opened successfully. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed build opened successfully.",
+        "highlyPressured": "I have already stated it plainly—the compressed build opened successfully."
+      },
+      "argumentId": "A-W03-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-4",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: One explanation was incomplete?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—one explanation was incomplete.",
+        "pressured": "Looking closely at the record, one explanation was incomplete.",
+        "highlyPressured": "Even under pressure, the record supports this: one explanation was incomplete."
+      },
+      "argumentId": "A-W03-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-5",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: I had no access to the calibration settings?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i had no access to the calibration settings.",
+        "pressured": "Looking closely at the record, i had no access to the calibration settings.",
+        "highlyPressured": "Even under pressure, the record supports this: i had no access to the calibration settings."
+      },
+      "argumentId": "A-W03-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-6",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: My experience covers only my own sessions?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—my experience covers only my own sessions.",
+        "pressured": "Looking closely at the record, my experience covers only my own sessions.",
+        "highlyPressured": "Even under pressure, the record supports this: my experience covers only my own sessions."
+      },
+      "argumentId": "A-W03-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-7",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: I repeated that question?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i repeated that question.",
+        "pressured": "Let me qualify that carefully: i repeated that question.",
+        "highlyPressured": "I must stay strictly within my scope—i repeated that question."
+      },
+      "argumentId": "A-W03-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-8",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The next response supplied more detail?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the next response supplied more detail.",
+        "pressured": "Let me qualify that carefully: the next response supplied more detail.",
+        "highlyPressured": "I must stay strictly within my scope—the next response supplied more detail."
+      },
+      "argumentId": "A-W03-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-p-9",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The device was usable without a network?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the device was usable without a network.",
+        "pressured": "Let me qualify that carefully: the device was usable without a network.",
+        "highlyPressured": "I must stay strictly within my scope—the device was usable without a network."
+      },
+      "argumentId": "A-W03-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-1",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I used EMMA on a personal device?",
+      "responseVariants": {
+        "calm": "I used EMMA on a personal device. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i used EMMA on a personal device.",
+        "highlyPressured": "I have already stated it plainly—i used EMMA on a personal device."
+      },
+      "argumentId": "A-W03-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-2",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The compressed build opened successfully?",
+      "responseVariants": {
+        "calm": "The compressed build opened successfully. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the compressed build opened successfully.",
+        "highlyPressured": "I have already stated it plainly—the compressed build opened successfully."
+      },
+      "argumentId": "A-W03-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-3",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The original build would not fit available memory?",
+      "responseVariants": {
+        "calm": "The original build would not fit available memory. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the original build would not fit available memory.",
+        "highlyPressured": "I have already stated it plainly—the original build would not fit available memory."
+      },
+      "argumentId": "A-W03-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-4",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I repeated that question?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—i repeated that question.",
+        "pressured": "Looking closely at the record, i repeated that question.",
+        "highlyPressured": "Even under pressure, the record supports this: i repeated that question."
+      },
+      "argumentId": "A-W03-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-5",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The next response supplied more detail?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the next response supplied more detail.",
+        "pressured": "Looking closely at the record, the next response supplied more detail.",
+        "highlyPressured": "Even under pressure, the record supports this: the next response supplied more detail."
+      },
+      "argumentId": "A-W03-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-6",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The device was usable without a network?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the device was usable without a network.",
+        "pressured": "Looking closely at the record, the device was usable without a network.",
+        "highlyPressured": "Even under pressure, the record supports this: the device was usable without a network."
+      },
+      "argumentId": "A-W03-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-7",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: One explanation was incomplete?",
+      "responseVariants": {
+        "calm": "Within my knowledge, one explanation was incomplete.",
+        "pressured": "Let me qualify that carefully: one explanation was incomplete.",
+        "highlyPressured": "I must stay strictly within my scope—one explanation was incomplete."
+      },
+      "argumentId": "A-W03-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-8",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I had no access to the calibration settings?",
+      "responseVariants": {
+        "calm": "Within my knowledge, i had no access to the calibration settings.",
+        "pressured": "Let me qualify that carefully: i had no access to the calibration settings.",
+        "highlyPressured": "I must stay strictly within my scope—i had no access to the calibration settings."
+      },
+      "argumentId": "A-W03-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    },
+    {
+      "id": "W03-d-9",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: My experience covers only my own sessions?",
+      "responseVariants": {
+        "calm": "Within my knowledge, my experience covers only my own sessions.",
+        "pressured": "Let me qualify that carefully: my experience covers only my own sessions.",
+        "highlyPressured": "I must stay strictly within my scope—my experience covers only my own sessions."
+      },
+      "argumentId": "A-W03-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E03",
+        "E09"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W03-p-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W03-F1",
+      "questionId": "W03-p-1",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F1",
+      "label": "I used EMMA on a personal device",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W03-p-2",
+      "signedWeight": -0.5,
+      "inferenceId": "W03-F2",
+      "questionId": "W03-p-2",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F2",
+      "label": "The original build would not fit available memory",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W03-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W03-F3",
+      "questionId": "W03-p-3",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F3",
+      "label": "The compressed build opened successfully",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W03-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W03-F4",
+      "questionId": "W03-p-4",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W03-F4",
+      "label": "One explanation was incomplete",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W03-p-5",
+      "signedWeight": 0.6,
+      "inferenceId": "W03-F7",
+      "questionId": "W03-p-5",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W03-F7",
+      "label": "I had no access to the calibration settings",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W03-p-6",
+      "signedWeight": -0.8,
+      "inferenceId": "W03-F9",
+      "questionId": "W03-p-6",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W03-F9",
+      "label": "My experience covers only my own sessions",
+      "signedEffect": -0.8
+    },
+    {
+      "id": "A-W03-p-7",
+      "signedWeight": 0.55,
+      "inferenceId": "W03-F5",
+      "questionId": "W03-p-7",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F5",
+      "label": "I repeated that question",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W03-p-8",
+      "signedWeight": -0.55,
+      "inferenceId": "W03-F6",
+      "questionId": "W03-p-8",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F6",
+      "label": "The next response supplied more detail",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W03-p-9",
+      "signedWeight": -0.5,
+      "inferenceId": "W03-F8",
+      "questionId": "W03-p-9",
+      "witnessId": "W03",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F8",
+      "label": "The device was usable without a network",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W03-d-1",
+      "signedWeight": -0.4,
+      "inferenceId": "W03-F1",
+      "questionId": "W03-d-1",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F1",
+      "label": "I used EMMA on a personal device",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W03-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W03-F3",
+      "questionId": "W03-d-2",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F3",
+      "label": "The compressed build opened successfully",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W03-d-3",
+      "signedWeight": -0.5,
+      "inferenceId": "W03-F2",
+      "questionId": "W03-d-3",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W03-F2",
+      "label": "The original build would not fit available memory",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W03-d-4",
+      "signedWeight": 0.55,
+      "inferenceId": "W03-F5",
+      "questionId": "W03-d-4",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W03-F5",
+      "label": "I repeated that question",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W03-d-5",
+      "signedWeight": -0.55,
+      "inferenceId": "W03-F6",
+      "questionId": "W03-d-5",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W03-F6",
+      "label": "The next response supplied more detail",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W03-d-6",
+      "signedWeight": -0.5,
+      "inferenceId": "W03-F8",
+      "questionId": "W03-d-6",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W03-F8",
+      "label": "The device was usable without a network",
+      "signedEffect": -0.5
+    },
+    {
+      "id": "A-W03-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W03-F4",
+      "questionId": "W03-d-7",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F4",
+      "label": "One explanation was incomplete",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W03-d-8",
+      "signedWeight": 0.6,
+      "inferenceId": "W03-F7",
+      "questionId": "W03-d-8",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F7",
+      "label": "I had no access to the calibration settings",
+      "signedEffect": 0.6
+    },
+    {
+      "id": "A-W03-d-9",
+      "signedWeight": -0.8,
+      "inferenceId": "W03-F9",
+      "questionId": "W03-d-9",
+      "witnessId": "W03",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W03-F9",
+      "label": "My experience covers only my own sessions",
+      "signedEffect": -0.8
+    }
+  ]
+}

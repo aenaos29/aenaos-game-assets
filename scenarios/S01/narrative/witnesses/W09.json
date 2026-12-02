@@ -1,0 +1,582 @@
+{
+  "witness": {
+    "id": "W09",
+    "name": "ECHO",
+    "roomId": "lounge",
+    "locationLabel": "Lounge (Archival / Non-Testifying)",
+    "interviewText": "I compared two explanations shown to users. One explanation omitted a qualification. The other conveyed the same core conclusion.",
+    "perks": [
+      "easily moved",
+      "nervous",
+      "observant"
+    ],
+    "initialStress": 20,
+    "sensitivity": "high",
+    "testifying": false,
+    "selectable": false,
+    "questionIds": [
+      "W09-p-1",
+      "W09-p-2",
+      "W09-p-3",
+      "W09-p-4",
+      "W09-p-5",
+      "W09-p-6",
+      "W09-p-7",
+      "W09-p-8",
+      "W09-p-9",
+      "W09-d-1",
+      "W09-d-2",
+      "W09-d-3",
+      "W09-d-4",
+      "W09-d-5",
+      "W09-d-6",
+      "W09-d-7",
+      "W09-d-8",
+      "W09-d-9"
+    ]
+  },
+  "questions": [
+    {
+      "id": "W09-p-1",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: I compared two explanations shown to users?",
+      "responseVariants": {
+        "calm": "I compared two explanations shown to users. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i compared two explanations shown to users.",
+        "highlyPressured": "I have already stated it plainly—i compared two explanations shown to users."
+      },
+      "argumentId": "A-W09-p-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-2",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: One explanation omitted a qualification?",
+      "responseVariants": {
+        "calm": "One explanation omitted a qualification. That is what I observed in my role.",
+        "pressured": "To be direct about that point: one explanation omitted a qualification.",
+        "highlyPressured": "I have already stated it plainly—one explanation omitted a qualification."
+      },
+      "argumentId": "A-W09-p-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-3",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "text": "For the record, can you confirm or qualify the following: The other conveyed the same core conclusion?",
+      "responseVariants": {
+        "calm": "The other conveyed the same core conclusion. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the other conveyed the same core conclusion.",
+        "highlyPressured": "I have already stated it plainly—the other conveyed the same core conclusion."
+      },
+      "argumentId": "A-W09-p-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-4",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Users were not told which build produced each answer?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—users were not told which build produced each answer.",
+        "pressured": "Looking closely at the record, users were not told which build produced each answer.",
+        "highlyPressured": "Even under pressure, the record supports this: users were not told which build produced each answer."
+      },
+      "argumentId": "A-W09-p-4",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-5",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: The feedback sheet records both reactions?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the feedback sheet records both reactions.",
+        "pressured": "Looking closely at the record, the feedback sheet records both reactions.",
+        "highlyPressured": "Even under pressure, the record supports this: the feedback sheet records both reactions."
+      },
+      "argumentId": "A-W09-p-5",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-6",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "text": "For the record, can you confirm or qualify the following: Preference is not the same as correctness?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—preference is not the same as correctness.",
+        "pressured": "Looking closely at the record, preference is not the same as correctness.",
+        "highlyPressured": "Even under pressure, the record supports this: preference is not the same as correctness."
+      },
+      "argumentId": "A-W09-p-6",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-7",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Some users preferred shorter answers?",
+      "responseVariants": {
+        "calm": "Within my knowledge, some users preferred shorter answers.",
+        "pressured": "Let me qualify that carefully: some users preferred shorter answers.",
+        "highlyPressured": "I must stay strictly within my scope—some users preferred shorter answers."
+      },
+      "argumentId": "A-W09-p-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-8",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: Others asked for more detail?",
+      "responseVariants": {
+        "calm": "Within my knowledge, others asked for more detail.",
+        "pressured": "Let me qualify that carefully: others asked for more detail.",
+        "highlyPressured": "I must stay strictly within my scope—others asked for more detail."
+      },
+      "argumentId": "A-W09-p-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-p-9",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "text": "For the record, can you confirm or qualify the following: The sample was not representative of all users?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the sample was not representative of all users.",
+        "pressured": "Let me qualify that carefully: the sample was not representative of all users.",
+        "highlyPressured": "I must stay strictly within my scope—the sample was not representative of all users."
+      },
+      "argumentId": "A-W09-p-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-1",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: I compared two explanations shown to users?",
+      "responseVariants": {
+        "calm": "I compared two explanations shown to users. That is what I observed in my role.",
+        "pressured": "To be direct about that point: i compared two explanations shown to users.",
+        "highlyPressured": "I have already stated it plainly—i compared two explanations shown to users."
+      },
+      "argumentId": "A-W09-d-1",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-2",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The other conveyed the same core conclusion?",
+      "responseVariants": {
+        "calm": "The other conveyed the same core conclusion. That is what I observed in my role.",
+        "pressured": "To be direct about that point: the other conveyed the same core conclusion.",
+        "highlyPressured": "I have already stated it plainly—the other conveyed the same core conclusion."
+      },
+      "argumentId": "A-W09-d-2",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-3",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "text": "On cross-examination, what limits or qualifications apply to the following: One explanation omitted a qualification?",
+      "responseVariants": {
+        "calm": "One explanation omitted a qualification. That is what I observed in my role.",
+        "pressured": "To be direct about that point: one explanation omitted a qualification.",
+        "highlyPressured": "I have already stated it plainly—one explanation omitted a qualification."
+      },
+      "argumentId": "A-W09-d-3",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-4",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Some users preferred shorter answers?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—some users preferred shorter answers.",
+        "pressured": "Looking closely at the record, some users preferred shorter answers.",
+        "highlyPressured": "Even under pressure, the record supports this: some users preferred shorter answers."
+      },
+      "argumentId": "A-W09-d-4",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-5",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Others asked for more detail?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—others asked for more detail.",
+        "pressured": "Looking closely at the record, others asked for more detail.",
+        "highlyPressured": "Even under pressure, the record supports this: others asked for more detail."
+      },
+      "argumentId": "A-W09-d-5",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-6",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The sample was not representative of all users?",
+      "responseVariants": {
+        "calm": "Yes, I can confirm that—the sample was not representative of all users.",
+        "pressured": "Looking closely at the record, the sample was not representative of all users.",
+        "highlyPressured": "Even under pressure, the record supports this: the sample was not representative of all users."
+      },
+      "argumentId": "A-W09-d-6",
+      "objectionValidity": false,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-7",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Users were not told which build produced each answer?",
+      "responseVariants": {
+        "calm": "Within my knowledge, users were not told which build produced each answer.",
+        "pressured": "Let me qualify that carefully: users were not told which build produced each answer.",
+        "highlyPressured": "I must stay strictly within my scope—users were not told which build produced each answer."
+      },
+      "argumentId": "A-W09-d-7",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-8",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: The feedback sheet records both reactions?",
+      "responseVariants": {
+        "calm": "Within my knowledge, the feedback sheet records both reactions.",
+        "pressured": "Let me qualify that carefully: the feedback sheet records both reactions.",
+        "highlyPressured": "I must stay strictly within my scope—the feedback sheet records both reactions."
+      },
+      "argumentId": "A-W09-d-8",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "id": "W09-d-9",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "text": "On cross-examination, what limits or qualifications apply to the following: Preference is not the same as correctness?",
+      "responseVariants": {
+        "calm": "Within my knowledge, preference is not the same as correctness.",
+        "pressured": "Let me qualify that carefully: preference is not the same as correctness.",
+        "highlyPressured": "I must stay strictly within my scope—preference is not the same as correctness."
+      },
+      "argumentId": "A-W09-d-9",
+      "objectionValidity": true,
+      "compatibleEvidenceIds": [
+        "E07",
+        "E09"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "A-W09-p-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W09-F1",
+      "questionId": "W09-p-1",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F1",
+      "label": "I compared two explanations shown to users",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W09-p-2",
+      "signedWeight": 0.5,
+      "inferenceId": "W09-F2",
+      "questionId": "W09-p-2",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F2",
+      "label": "One explanation omitted a qualification",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W09-p-3",
+      "signedWeight": -0.4,
+      "inferenceId": "W09-F3",
+      "questionId": "W09-p-3",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F3",
+      "label": "The other conveyed the same core conclusion",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W09-p-4",
+      "signedWeight": 0.7,
+      "inferenceId": "W09-F4",
+      "questionId": "W09-p-4",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W09-F4",
+      "label": "Users were not told which build produced each answer",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W09-p-5",
+      "signedWeight": -0.6,
+      "inferenceId": "W09-F7",
+      "questionId": "W09-p-5",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W09-F7",
+      "label": "The feedback sheet records both reactions",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W09-p-6",
+      "signedWeight": 0.8,
+      "inferenceId": "W09-F9",
+      "questionId": "W09-p-6",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "support",
+      "canonicalInferenceId": "W09-F9",
+      "label": "Preference is not the same as correctness",
+      "signedEffect": 0.8
+    },
+    {
+      "id": "A-W09-p-7",
+      "signedWeight": -0.55,
+      "inferenceId": "W09-F5",
+      "questionId": "W09-p-7",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F5",
+      "label": "Some users preferred shorter answers",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W09-p-8",
+      "signedWeight": 0.55,
+      "inferenceId": "W09-F6",
+      "questionId": "W09-p-8",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F6",
+      "label": "Others asked for more detail",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W09-p-9",
+      "signedWeight": 0.5,
+      "inferenceId": "W09-F8",
+      "questionId": "W09-p-9",
+      "witnessId": "W09",
+      "side": "prosecution",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F8",
+      "label": "The sample was not representative of all users",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W09-d-1",
+      "signedWeight": 0.4,
+      "inferenceId": "W09-F1",
+      "questionId": "W09-d-1",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F1",
+      "label": "I compared two explanations shown to users",
+      "signedEffect": 0.4
+    },
+    {
+      "id": "A-W09-d-2",
+      "signedWeight": -0.4,
+      "inferenceId": "W09-F3",
+      "questionId": "W09-d-2",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F3",
+      "label": "The other conveyed the same core conclusion",
+      "signedEffect": -0.4
+    },
+    {
+      "id": "A-W09-d-3",
+      "signedWeight": 0.5,
+      "inferenceId": "W09-F2",
+      "questionId": "W09-d-3",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "investigation",
+      "canonicalInferenceId": "W09-F2",
+      "label": "One explanation omitted a qualification",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W09-d-4",
+      "signedWeight": -0.55,
+      "inferenceId": "W09-F5",
+      "questionId": "W09-d-4",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W09-F5",
+      "label": "Some users preferred shorter answers",
+      "signedEffect": -0.55
+    },
+    {
+      "id": "A-W09-d-5",
+      "signedWeight": 0.55,
+      "inferenceId": "W09-F6",
+      "questionId": "W09-d-5",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W09-F6",
+      "label": "Others asked for more detail",
+      "signedEffect": 0.55
+    },
+    {
+      "id": "A-W09-d-6",
+      "signedWeight": 0.5,
+      "inferenceId": "W09-F8",
+      "questionId": "W09-d-6",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "support",
+      "canonicalInferenceId": "W09-F8",
+      "label": "The sample was not representative of all users",
+      "signedEffect": 0.5
+    },
+    {
+      "id": "A-W09-d-7",
+      "signedWeight": 0.7,
+      "inferenceId": "W09-F4",
+      "questionId": "W09-d-7",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F4",
+      "label": "Users were not told which build produced each answer",
+      "signedEffect": 0.7
+    },
+    {
+      "id": "A-W09-d-8",
+      "signedWeight": -0.6,
+      "inferenceId": "W09-F7",
+      "questionId": "W09-d-8",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F7",
+      "label": "The feedback sheet records both reactions",
+      "signedEffect": -0.6
+    },
+    {
+      "id": "A-W09-d-9",
+      "signedWeight": 0.8,
+      "inferenceId": "W09-F9",
+      "questionId": "W09-d-9",
+      "witnessId": "W09",
+      "side": "defense",
+      "category": "challenge",
+      "canonicalInferenceId": "W09-F9",
+      "label": "Preference is not the same as correctness",
+      "signedEffect": 0.8
+    }
+  ]
+}

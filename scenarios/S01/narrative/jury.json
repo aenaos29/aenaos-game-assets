@@ -1,0 +1,137 @@
+[
+  {
+    "id": "J01",
+    "perks": [
+      "analytical",
+      "skeptical",
+      "composed"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 0.6
+      }
+    }
+  },
+  {
+    "id": "J02",
+    "perks": [
+      "observant",
+      "analytical",
+      "resilient"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 1
+      }
+    }
+  },
+  {
+    "id": "J03",
+    "perks": [
+      "nervous",
+      "cooperative",
+      "sensitive"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 1,
+        "neutral": 0.8,
+        "aggressive": 0.6
+      }
+    }
+  },
+  {
+    "id": "J04",
+    "perks": [
+      "analytical",
+      "observant",
+      "composed"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 0.6
+      }
+    }
+  },
+  {
+    "id": "J05",
+    "perks": [
+      "sensitive",
+      "observant",
+      "cooperative"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 1,
+        "neutral": 1,
+        "aggressive": 0.6
+      }
+    }
+  },
+  {
+    "id": "J06",
+    "perks": [
+      "skeptical",
+      "composed",
+      "analytical"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 0.6
+      }
+    }
+  },
+  {
+    "id": "J07",
+    "perks": [
+      "observant",
+      "resilient",
+      "skeptical"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 1
+      }
+    }
+  },
+  {
+    "id": "J08",
+    "perks": [
+      "dominant",
+      "composed",
+      "analytical"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 0.8,
+        "neutral": 1,
+        "aggressive": 1
+      }
+    }
+  },
+  {
+    "id": "J09",
+    "perks": [
+      "easily moved",
+      "nervous",
+      "observant"
+    ],
+    "hiddenSensitivities": {
+      "toneMultiplier": {
+        "gentle": 1,
+        "neutral": 1,
+        "aggressive": 0.6
+      }
+    }
+  }
+]

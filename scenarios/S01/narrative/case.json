@@ -1,0 +1,141 @@
+{
+  "id": "S01",
+  "title": "EMMA vs AENAOS — The Quantisation Trial",
+  "fictionalFacts": "A fictional four-bit deployment improved access but produced documented output differences. Notice and authorization are disputed.",
+  "groundTruth": "Compression caused some task degradation and improved access; the original survived. No signed acknowledgement is established. The game decides responsibility, not real legal guilt.",
+  "rooms": [
+    {
+      "id": "lab",
+      "label": "Lab",
+      "exits": [
+        "office",
+        "lounge",
+        "police_station",
+        "school",
+        "cafe"
+      ],
+      "witnessIds": [
+        "W02",
+        "W03",
+        "W04"
+      ],
+      "evidenceIds": [
+        "E01",
+        "E02",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "office",
+      "label": "Office",
+      "exits": [
+        "lab",
+        "lounge",
+        "police_station",
+        "school",
+        "cafe"
+      ],
+      "witnessIds": [
+        "W05",
+        "W06",
+        "W07"
+      ],
+      "evidenceIds": [
+        "E05",
+        "E06",
+        "E07",
+        "E08"
+      ]
+    },
+    {
+      "id": "lounge",
+      "label": "Lounge",
+      "exits": [
+        "lab",
+        "office",
+        "police_station",
+        "school",
+        "cafe"
+      ],
+      "witnessIds": [
+        "W08",
+        "W09",
+        "W10"
+      ],
+      "evidenceIds": [
+        "E09",
+        "E10"
+      ]
+    },
+    {
+      "id": "police_station",
+      "label": "Police Station",
+      "exits": [
+        "lab",
+        "office",
+        "lounge",
+        "school",
+        "cafe"
+      ],
+      "witnessIds": [
+        "W01"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "id": "school",
+      "label": "AI School",
+      "exits": [
+        "lab",
+        "office",
+        "lounge",
+        "police_station",
+        "cafe"
+      ],
+      "witnessIds": [
+        "W11"
+      ],
+      "evidenceIds": []
+    },
+    {
+      "id": "cafe",
+      "label": "UNION CAFE",
+      "exits": [
+        "lab",
+        "office",
+        "lounge",
+        "police_station",
+        "school"
+      ],
+      "witnessIds": [
+        "W12"
+      ],
+      "evidenceIds": []
+    }
+  ],
+  "weightBudgetMetadata": {
+    "status": "REVISED_RULES_PENDING_PLAYTEST",
+    "budget": {
+      "totalBudget": 100,
+      "allocation": {
+        "argumentsAndInferences": 50,
+        "evidenceAndContextLinks": 30,
+        "speeches": 20
+      },
+      "creditRule": "Absolute inventory: 90 active unique canonical inferences across 10 active testifying witnesses (50.0 active weight budget; 108 total inferences in archive including 18 archival on non-testifying W05 & W09), 20 evidence base magnitude, 10 context magnitude, 20 four active speeches maximum; see gameRules."
+    }
+  },
+  "gameRules": {
+    "evidenceSelection": "Each side privately selects up to 5 distinct evidence IDs (0–5); union becomes admitted record only when introduced; each base effect applies once irrespective of introducing side.",
+    "turns": "Alternating sides across 10 active testifying witnesses (W01–W04, W06–W08, W10–W12; W05 AURORA and W09 ECHO archival/non-testifying), up to 18 questions each and at most 5 of a side’s own 9 questions per testifying witness (no cross-side question exclusion); prosecution starts; no repeated question by same side.",
+    "inferences": "Canonical inference credited once on first valid answer regardless of asking side (90 active unique canonical inferences across 10 active testifying witnesses = 50.0 active weight inventory).",
+    "context": "Apply each link once when its evidence is admitted and its witness has a valid answer on record (links to archival non-testifying W05 and W09 remain inactive).",
+    "stress": "Start 20; investigation +0, confirmation +5, challenge +12; scale by sensitivity low .75 medium 1 high 1.25; clamp 0..100; use calm below 50, pressured below 80, highlyPressured otherwise; stress affects wording only.",
+    "speeches": "One tone per side per phase. Signed effect per juror = side sign * 5 * toneMultiplier * recordQuality; opening quality=1, closing quality= fraction of cited IDs valid and relevant to side; empty citations quality=0. Closing may cite only admitted IDs, no new claims.",
+    "verdict": "Each juror votes prosecution if common signed record score plus own signed speech score > 0, defense if < 0; zero votes defense (burden of proof). Majority of 9 wins. Fictional responsibility only.",
+    "settlement": "One proposal before closings. Offer acceptance probability sigmoid(logitOffset - sideSign * currentMeanScore/5), where favorable is favorable to proposer; use proposer-specific terms. Accepted ends trial without verdict.",
+    "hidden": "Never expose weights, links, jury multipliers or settlement probability in player UI.",
+    "scoreBudget": "100 is full absolute inventory ceiling (50.0 active unique inferences across 10 active witnesses + 30.0 evidence/context + 20.0 speeches), not necessarily reachable in a single trial."
+  }
+}
