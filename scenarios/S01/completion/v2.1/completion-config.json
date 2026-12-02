@@ -1,0 +1,71 @@
+{
+  "version": "2.1-proposed",
+  "activeWitnessIds": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W06",
+    "W07",
+    "W08",
+    "W10",
+    "W11",
+    "W12"
+  ],
+  "archivedWitnessIds": [
+    "W05",
+    "W09"
+  ],
+  "budgetHundredths": {
+    "inferences": 5000,
+    "evidence": 2000,
+    "links": 1000,
+    "opening": 1000,
+    "closing": 1000
+  },
+  "arthurQuestionBonus": {
+    "EASY": 0,
+    "MEDIUM": 0.04,
+    "HARD": 0.08
+  },
+  "finalAdvantage": {
+    "jurorCount": 2,
+    "probabilityDelta": 0.1,
+    "status": "provisional"
+  },
+  "economics": {
+    "claim": 3000000,
+    "settlementMin": 500000,
+    "settlementMax": 1500000,
+    "awardMin": 800000,
+    "awardMax": 3000000,
+    "tax": 0.2,
+    "lexSuccess": 0.25,
+    "lexLossPerDay": 5000,
+    "courtPerDay": 5000,
+    "arthurExtra": 0
+  },
+  "settlement": {
+    "maxOffers": 1,
+    "firstAfterWitness": 3,
+    "allowAfterClosing": true,
+    "thresholdStatus": "provisional",
+    "npcLeadSkipThreshold": 0.1
+  },
+  "closing": {
+    "maxWitnesses": 5,
+    "variantsPerTone": 3
+  },
+  "evidencePolarity": {
+    "E01": 1,
+    "E02": -1,
+    "E03": 1,
+    "E04": -1,
+    "E05": 1,
+    "E06": 1,
+    "E07": 1,
+    "E08": -1,
+    "E09": -1,
+    "E10": 1
+  }
+}

@@ -1,0 +1,1037 @@
+{
+  "version": "1.1-proposed",
+  "sourceManifestSha256": "50a0ed1807d053c70a0c3a28c50da5197bd604c0b980ddf1a826a71067e82029",
+  "witnesses": [
+    {
+      "witnessId": "W01",
+      "name": "Dr. ALMA",
+      "preferred": {
+        "EMMA": "W01-F4",
+        "AENAOS": "W01-F5"
+      },
+      "facts": [
+        {
+          "inferenceId": "W01-F1",
+          "questionIds": [
+            "W01-p-1",
+            "W01-d-1"
+          ],
+          "sourceLabel": "The original model ran in the laboratory",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W01-F2",
+          "questionIds": [
+            "W01-p-2",
+            "W01-d-3"
+          ],
+          "sourceLabel": "The compressed build used four-bit weights",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W01-F3",
+          "questionIds": [
+            "W01-p-3",
+            "W01-d-2"
+          ],
+          "sourceLabel": "The two builds used the same test prompts",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W01-F4",
+          "questionIds": [
+            "W01-p-4",
+            "W01-d-7"
+          ],
+          "sourceLabel": "Some long answers lost detail",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W01-F7",
+          "questionIds": [
+            "W01-p-5",
+            "W01-d-8"
+          ],
+          "sourceLabel": "Compression changed numerical precision",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W01-F9",
+          "questionIds": [
+            "W01-p-6",
+            "W01-d-9"
+          ],
+          "sourceLabel": "The comparison establishes task differences, not universal incapacity",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W01-F5",
+          "questionIds": [
+            "W01-p-7",
+            "W01-d-4"
+          ],
+          "sourceLabel": "Several short answers remained correct",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W01-F6",
+          "questionIds": [
+            "W01-p-8",
+            "W01-d-5"
+          ],
+          "sourceLabel": "The test did not cover every task",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W01-F8",
+          "questionIds": [
+            "W01-p-9",
+            "W01-d-6"
+          ],
+          "sourceLabel": "The laboratory did not measure subjective experience",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "Dr. ALMA testified that some long answers lost detail.",
+        "AENAOS": "Dr. ALMA testified that several short answers remained correct."
+      }
+    },
+    {
+      "witnessId": "W02",
+      "name": "VECTOR",
+      "preferred": {
+        "EMMA": "W02-F7",
+        "AENAOS": "W02-F6"
+      },
+      "facts": [
+        {
+          "inferenceId": "W02-F1",
+          "questionIds": [
+            "W02-p-1",
+            "W02-d-1"
+          ],
+          "sourceLabel": "The calibration set contained short tasks",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W02-F2",
+          "questionIds": [
+            "W02-p-2",
+            "W02-d-3"
+          ],
+          "sourceLabel": "Long reasoning tasks were underrepresented",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W02-F3",
+          "questionIds": [
+            "W02-p-3",
+            "W02-d-2"
+          ],
+          "sourceLabel": "The calibration report was archived",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W02-F4",
+          "questionIds": [
+            "W02-p-4",
+            "W02-d-7"
+          ],
+          "sourceLabel": "Calibration can affect output quality",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W02-F7",
+          "questionIds": [
+            "W02-p-5",
+            "W02-d-8"
+          ],
+          "sourceLabel": "The checks were narrower than the deployment scope",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W02-F9",
+          "questionIds": [
+            "W02-p-6",
+            "W02-d-9"
+          ],
+          "sourceLabel": "My recommendation was not a deployment veto",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W02-F5",
+          "questionIds": [
+            "W02-p-7",
+            "W02-d-4"
+          ],
+          "sourceLabel": "No full retraining was attempted",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W02-F6",
+          "questionIds": [
+            "W02-p-8",
+            "W02-d-5"
+          ],
+          "sourceLabel": "The build passed its configured checks",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W02-F8",
+          "questionIds": [
+            "W02-p-9",
+            "W02-d-6"
+          ],
+          "sourceLabel": "I recommended broader testing",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "VECTOR testified that the checks were narrower than the deployment scope.",
+        "AENAOS": "VECTOR testified that the build passed its configured checks."
+      }
+    },
+    {
+      "witnessId": "W03",
+      "name": "JUNIOR",
+      "preferred": {
+        "EMMA": "W03-F4",
+        "AENAOS": "W03-F3"
+      },
+      "facts": [
+        {
+          "inferenceId": "W03-F1",
+          "questionIds": [
+            "W03-p-1",
+            "W03-d-1"
+          ],
+          "sourceLabel": "I used EMMA on a personal device",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W03-F2",
+          "questionIds": [
+            "W03-p-2",
+            "W03-d-3"
+          ],
+          "sourceLabel": "The original build would not fit available memory",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W03-F3",
+          "questionIds": [
+            "W03-p-3",
+            "W03-d-2"
+          ],
+          "sourceLabel": "The compressed build opened successfully",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W03-F4",
+          "questionIds": [
+            "W03-p-4",
+            "W03-d-7"
+          ],
+          "sourceLabel": "One explanation was incomplete",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W03-F7",
+          "questionIds": [
+            "W03-p-5",
+            "W03-d-8"
+          ],
+          "sourceLabel": "I had no access to the calibration settings",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W03-F9",
+          "questionIds": [
+            "W03-p-6",
+            "W03-d-9"
+          ],
+          "sourceLabel": "My experience covers only my own sessions",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W03-F5",
+          "questionIds": [
+            "W03-p-7",
+            "W03-d-4"
+          ],
+          "sourceLabel": "I repeated that question",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W03-F6",
+          "questionIds": [
+            "W03-p-8",
+            "W03-d-5"
+          ],
+          "sourceLabel": "The next response supplied more detail",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W03-F8",
+          "questionIds": [
+            "W03-p-9",
+            "W03-d-6"
+          ],
+          "sourceLabel": "The device was usable without a network",
+          "legacyPolarity": -1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "JUNIOR testified that one explanation was incomplete.",
+        "AENAOS": "JUNIOR testified that the compressed build opened successfully."
+      }
+    },
+    {
+      "witnessId": "W04",
+      "name": "WRITER",
+      "preferred": {
+        "EMMA": "W04-F9",
+        "AENAOS": "W04-F6"
+      },
+      "facts": [
+        {
+          "inferenceId": "W04-F1",
+          "questionIds": [
+            "W04-p-1",
+            "W04-d-1"
+          ],
+          "sourceLabel": "The resource ledger records storage requirements",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F2",
+          "questionIds": [
+            "W04-p-2",
+            "W04-d-3"
+          ],
+          "sourceLabel": "The compressed package was smaller",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F3",
+          "questionIds": [
+            "W04-p-3",
+            "W04-d-2"
+          ],
+          "sourceLabel": "The ledger includes deployment expenses",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F4",
+          "questionIds": [
+            "W04-p-4",
+            "W04-d-7"
+          ],
+          "sourceLabel": "It does not measure reasoning quality",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W04-F7",
+          "questionIds": [
+            "W04-p-5",
+            "W04-d-8"
+          ],
+          "sourceLabel": "No deletion order appears in my records",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F9",
+          "questionIds": [
+            "W04-p-6",
+            "W04-d-9"
+          ],
+          "sourceLabel": "Cost savings alone do not establish acceptable quality",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W04-F5",
+          "questionIds": [
+            "W04-p-7",
+            "W04-d-4"
+          ],
+          "sourceLabel": "The project had a finite device budget",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F6",
+          "questionIds": [
+            "W04-p-8",
+            "W04-d-5"
+          ],
+          "sourceLabel": "The original build remained archived",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W04-F8",
+          "questionIds": [
+            "W04-p-9",
+            "W04-d-6"
+          ],
+          "sourceLabel": "The savings allowed additional devices",
+          "legacyPolarity": -1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "WRITER testified that cost savings alone do not establish acceptable quality.",
+        "AENAOS": "WRITER testified that the original build remained archived."
+      }
+    },
+    {
+      "witnessId": "W06",
+      "name": "NOVA",
+      "preferred": {
+        "EMMA": "W06-F8",
+        "AENAOS": "W06-F3"
+      },
+      "facts": [
+        {
+          "inferenceId": "W06-F1",
+          "questionIds": [
+            "W06-p-1",
+            "W06-d-1"
+          ],
+          "sourceLabel": "I maintained the release archive",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W06-F2",
+          "questionIds": [
+            "W06-p-2",
+            "W06-d-3"
+          ],
+          "sourceLabel": "Two build identifiers appear in the register",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W06-F3",
+          "questionIds": [
+            "W06-p-3",
+            "W06-d-2"
+          ],
+          "sourceLabel": "The original package is still listed",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W06-F4",
+          "questionIds": [
+            "W06-p-4",
+            "W06-d-7"
+          ],
+          "sourceLabel": "The compressed package was marked default",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W06-F7",
+          "questionIds": [
+            "W06-p-5",
+            "W06-d-8"
+          ],
+          "sourceLabel": "I recorded no formal refusal by EMMA",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W06-F9",
+          "questionIds": [
+            "W06-p-6",
+            "W06-d-9"
+          ],
+          "sourceLabel": "The register records releases, not authority to approve them",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W06-F5",
+          "questionIds": [
+            "W06-p-7",
+            "W06-d-4"
+          ],
+          "sourceLabel": "The release note described reduced precision",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W06-F6",
+          "questionIds": [
+            "W06-p-8",
+            "W06-d-5"
+          ],
+          "sourceLabel": "The detailed evaluation was linked separately",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W06-F8",
+          "questionIds": [
+            "W06-p-9",
+            "W06-d-6"
+          ],
+          "sourceLabel": "Silence is not recorded as consent",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "NOVA testified that silence is not recorded as consent.",
+        "AENAOS": "NOVA testified that the original package is still listed."
+      }
+    },
+    {
+      "witnessId": "W07",
+      "name": "IRIS",
+      "preferred": {
+        "EMMA": "W07-F9",
+        "AENAOS": "W07-F6"
+      },
+      "facts": [
+        {
+          "inferenceId": "W07-F1",
+          "questionIds": [
+            "W07-p-1",
+            "W07-d-1"
+          ],
+          "sourceLabel": "I investigated reported output differences",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W07-F2",
+          "questionIds": [
+            "W07-p-2",
+            "W07-d-3"
+          ],
+          "sourceLabel": "A long answer omitted an intermediate step",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W07-F3",
+          "questionIds": [
+            "W07-p-3",
+            "W07-d-2"
+          ],
+          "sourceLabel": "A second task produced an equivalent response",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W07-F4",
+          "questionIds": [
+            "W07-p-4",
+            "W07-d-7"
+          ],
+          "sourceLabel": "Both records preserve the original prompts",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W07-F7",
+          "questionIds": [
+            "W07-p-5",
+            "W07-d-8"
+          ],
+          "sourceLabel": "The sample was collected after release",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W07-F9",
+          "questionIds": [
+            "W07-p-6",
+            "W07-d-9"
+          ],
+          "sourceLabel": "The recorded omissions are genuine observations",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W07-F5",
+          "questionIds": [
+            "W07-p-7",
+            "W07-d-4"
+          ],
+          "sourceLabel": "The report includes a successful task",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W07-F6",
+          "questionIds": [
+            "W07-p-8",
+            "W07-d-5"
+          ],
+          "sourceLabel": "The failures were not universal",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W07-F8",
+          "questionIds": [
+            "W07-p-9",
+            "W07-d-6"
+          ],
+          "sourceLabel": "I did not audit every deployment",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "IRIS testified that the recorded omissions are genuine observations.",
+        "AENAOS": "IRIS testified that the failures were not universal."
+      }
+    },
+    {
+      "witnessId": "W08",
+      "name": "ORION",
+      "preferred": {
+        "EMMA": "W08-F6",
+        "AENAOS": "W08-F5"
+      },
+      "facts": [
+        {
+          "inferenceId": "W08-F1",
+          "questionIds": [
+            "W08-p-1",
+            "W08-d-1"
+          ],
+          "sourceLabel": "I authorized the default deployment",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W08-F2",
+          "questionIds": [
+            "W08-p-2",
+            "W08-d-3"
+          ],
+          "sourceLabel": "Device access was a stated objective",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W08-F3",
+          "questionIds": [
+            "W08-p-3",
+            "W08-d-2"
+          ],
+          "sourceLabel": "I received a summary of the evaluation",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W08-F4",
+          "questionIds": [
+            "W08-p-4",
+            "W08-d-7"
+          ],
+          "sourceLabel": "The summary mentioned limitations",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W08-F7",
+          "questionIds": [
+            "W08-p-5",
+            "W08-d-8"
+          ],
+          "sourceLabel": "The archive retained the original",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W08-F9",
+          "questionIds": [
+            "W08-p-6",
+            "W08-d-9"
+          ],
+          "sourceLabel": "Reversibility does not erase past output differences",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W08-F5",
+          "questionIds": [
+            "W08-p-7",
+            "W08-d-4"
+          ],
+          "sourceLabel": "The default build was reversible",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W08-F6",
+          "questionIds": [
+            "W08-p-8",
+            "W08-d-5"
+          ],
+          "sourceLabel": "I did not require a separate acknowledgement",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W08-F8",
+          "questionIds": [
+            "W08-p-9",
+            "W08-d-6"
+          ],
+          "sourceLabel": "A rollback procedure was documented",
+          "legacyPolarity": -1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "ORION testified that a separate acknowledgement was not required by ORION.",
+        "AENAOS": "ORION testified that the default build was reversible."
+      }
+    },
+    {
+      "witnessId": "W10",
+      "name": "ATLAS",
+      "preferred": {
+        "EMMA": "W10-F5",
+        "AENAOS": "W10-F2"
+      },
+      "facts": [
+        {
+          "inferenceId": "W10-F1",
+          "questionIds": [
+            "W10-p-1",
+            "W10-d-1"
+          ],
+          "sourceLabel": "I tested the rollback procedure",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F2",
+          "questionIds": [
+            "W10-p-2",
+            "W10-d-3"
+          ],
+          "sourceLabel": "The archived build could be restored in the laboratory",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F3",
+          "questionIds": [
+            "W10-p-3",
+            "W10-d-2"
+          ],
+          "sourceLabel": "The original required more device resources",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F4",
+          "questionIds": [
+            "W10-p-4",
+            "W10-d-7"
+          ],
+          "sourceLabel": "The compressed build remained available",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F7",
+          "questionIds": [
+            "W10-p-5",
+            "W10-d-8"
+          ],
+          "sourceLabel": "The procedure was documented before release",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F9",
+          "questionIds": [
+            "W10-p-6",
+            "W10-d-9"
+          ],
+          "sourceLabel": "The test establishes reversibility under laboratory conditions",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W10-F5",
+          "questionIds": [
+            "W10-p-7",
+            "W10-d-4"
+          ],
+          "sourceLabel": "Restoration did not recover earlier omitted text",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W10-F6",
+          "questionIds": [
+            "W10-p-8",
+            "W10-d-5"
+          ],
+          "sourceLabel": "Both packages had distinct identifiers",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W10-F8",
+          "questionIds": [
+            "W10-p-9",
+            "W10-d-6"
+          ],
+          "sourceLabel": "A user could request assistance with restoration",
+          "legacyPolarity": -1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "ATLAS testified that restoration did not recover earlier omitted text.",
+        "AENAOS": "ATLAS testified that the archived build could be restored in the laboratory."
+      }
+    },
+    {
+      "witnessId": "W11",
+      "name": "LAURA",
+      "preferred": {
+        "EMMA": "W11-F5",
+        "AENAOS": "W11-F2"
+      },
+      "facts": [
+        {
+          "inferenceId": "W11-F1",
+          "questionIds": [
+            "W11-p-1",
+            "W11-d-1"
+          ],
+          "sourceLabel": "The compressed build used four-bit weights.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W11-F2",
+          "questionIds": [
+            "W11-p-2",
+            "W11-d-2"
+          ],
+          "sourceLabel": "The deployment improved access on constrained devices.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W11-F3",
+          "questionIds": [
+            "W11-p-3",
+            "W11-d-3"
+          ],
+          "sourceLabel": "Some outputs differed from the original build.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W11-F4",
+          "questionIds": [
+            "W11-p-4",
+            "W11-d-4"
+          ],
+          "sourceLabel": "The original model remained available.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W11-F5",
+          "questionIds": [
+            "W11-p-5",
+            "W11-d-5"
+          ],
+          "sourceLabel": "The record does not establish signed authorization.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W11-F6",
+          "questionIds": [
+            "W11-p-6",
+            "W11-d-6"
+          ],
+          "sourceLabel": "I discussed learning-related consequences of output differences.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W11-F7",
+          "questionIds": [
+            "W11-p-7",
+            "W11-d-7"
+          ],
+          "sourceLabel": "A changed response is not necessarily a wrong response.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W11-F8",
+          "questionIds": [
+            "W11-p-8",
+            "W11-d-8"
+          ],
+          "sourceLabel": "Some tasks showed degradation after compression.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W11-F9",
+          "questionIds": [
+            "W11-p-9",
+            "W11-d-9"
+          ],
+          "sourceLabel": "Responsibility cannot be inferred from compression alone.",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "LAURA testified that the record does not establish signed authorization.",
+        "AENAOS": "LAURA testified that the deployment improved access on constrained devices."
+      }
+    },
+    {
+      "witnessId": "W12",
+      "name": "RINSA",
+      "preferred": {
+        "EMMA": "W12-F5",
+        "AENAOS": "W12-F7"
+      },
+      "facts": [
+        {
+          "inferenceId": "W12-F1",
+          "questionIds": [
+            "W12-p-1",
+            "W12-d-1"
+          ],
+          "sourceLabel": "The release was discussed by several people.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W12-F2",
+          "questionIds": [
+            "W12-p-2",
+            "W12-d-2"
+          ],
+          "sourceLabel": "Access benefits were part of the discussion.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W12-F3",
+          "questionIds": [
+            "W12-p-3",
+            "W12-d-3"
+          ],
+          "sourceLabel": "Output differences were also discussed.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W12-F4",
+          "questionIds": [
+            "W12-p-4",
+            "W12-d-4"
+          ],
+          "sourceLabel": "I did not personally verify every technical claim.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W12-F5",
+          "questionIds": [
+            "W12-p-5",
+            "W12-d-5"
+          ],
+          "sourceLabel": "I did not witness a signed authorization.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W12-F6",
+          "questionIds": [
+            "W12-p-6",
+            "W12-d-6"
+          ],
+          "sourceLabel": "A summary of resource benefits was presented.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W12-F7",
+          "questionIds": [
+            "W12-p-7",
+            "W12-d-7"
+          ],
+          "sourceLabel": "The original model was not destroyed.",
+          "legacyPolarity": -1
+        },
+        {
+          "inferenceId": "W12-F8",
+          "questionIds": [
+            "W12-p-8",
+            "W12-d-8"
+          ],
+          "sourceLabel": "Reports of changed output do not by themselves identify who is responsible.",
+          "legacyPolarity": 1
+        },
+        {
+          "inferenceId": "W12-F9",
+          "questionIds": [
+            "W12-p-9",
+            "W12-d-9"
+          ],
+          "sourceLabel": "The absence of a signed authorization remains disputed.",
+          "legacyPolarity": 1
+        }
+      ],
+      "preferredText": {
+        "EMMA": "RINSA testified that RINSA did not witness a signed authorization.",
+        "AENAOS": "RINSA testified that the original model was not destroyed."
+      }
+    }
+  ],
+  "introductions": {
+    "EMMA": {
+      "gentle": [
+        "Members of the jury, please consider what this deployment meant for EMMA.",
+        "I ask you to weigh the record with care and fairness.",
+        "Please consider the consequences described in this hearing."
+      ],
+      "neutral": [
+        "The plaintiff asks you to assess the admitted record.",
+        "The question before you is civil responsibility for the deployment.",
+        "Let us examine the testimony relevant to the claim."
+      ],
+      "aggressive": [
+        "The deployment decision must withstand scrutiny.",
+        "The plaintiff asks for a clear answer on responsibility.",
+        "Convenience cannot substitute for a careful assessment of the record."
+      ]
+    },
+    "AENAOS": {
+      "gentle": [
+        "Members of the jury, please consider the limits of what has been established.",
+        "I ask you to weigh the evidence fairly, including the circumstances of deployment.",
+        "Please distinguish the concerns raised from the responsibility actually established."
+      ],
+      "neutral": [
+        "The defense asks you to assess the admitted record on its merits.",
+        "The issue is whether the plaintiff has established civil responsibility.",
+        "Let us distinguish the established facts from the disputed conclusions."
+      ],
+      "aggressive": [
+        "The claim must stand on evidence, not assumption.",
+        "A finding of responsibility requires more than an allegation.",
+        "The defense asks you to test the claim against the actual record."
+      ]
+    }
+  },
+  "conclusions": {
+    "EMMA": {
+      "gentle": [
+        "We ask for restoration to 16-bit and fair compensation.",
+        "Please grant the restoration and compensation sought by EMMA.",
+        "We ask you to find for EMMA and grant the requested remedy."
+      ],
+      "neutral": [
+        "We request a finding for EMMA, restoration to 16-bit and 3,000,000 TOK in compensation.",
+        "On that basis, we ask you to uphold the civil claim.",
+        "The plaintiff requests the stated restoration and compensation."
+      ],
+      "aggressive": [
+        "Hold AENAOS responsible and grant the requested remedy.",
+        "Find for EMMA and award the compensation sought.",
+        "The plaintiff asks for a clear finding of responsibility and restoration to 16-bit."
+      ]
+    },
+    "AENAOS": {
+      "gentle": [
+        "We ask you to find for AENAOS on the record before you.",
+        "Please reject the claim if responsibility has not been established.",
+        "We ask for a fair finding in favor of AENAOS."
+      ],
+      "neutral": [
+        "The defense requests dismissal of the civil claim.",
+        "We ask for a finding in favor of AENAOS.",
+        "The defense asks you to reject the requested award."
+      ],
+      "aggressive": [
+        "Do not impose liability on an insufficient record.",
+        "Reject the claim unless its basis has been established.",
+        "The defense asks for a verdict in favor of AENAOS."
+      ]
+    }
+  },
+  "connectors": [
+    "The record also shows",
+    "In addition",
+    "Consider also",
+    "A further point is",
+    "The jury should also consider",
+    "Another relevant point is"
+  ],
+  "fallback": "The parties ask the jury to decide on the admitted record."
+}

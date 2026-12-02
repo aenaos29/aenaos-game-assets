@@ -1,0 +1,1 @@
+PASS: 23 assertions; standalone helpers only, not integrated trial simulation.
