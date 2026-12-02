@@ -1,0 +1,106 @@
+{
+  "version": "3.0",
+  "source": "project-files(20).zip / migration/S01/",
+  "files": [
+    {
+      "path": "MIGRATION_HANDOFF.md",
+      "sha256": "42f1487b6ed6557045772e2c3b3b9959ae62961aa8e0017235d1b19a1a557766",
+      "bytes": 5633
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "sha256": "260f0d9868de907bc431088f0102f12a3ac15a9d86792193b0fa118358c4a142",
+      "bytes": 7638
+    },
+    {
+      "path": "canonical-case/blueprints/A01_justice_hall.json",
+      "sha256": "276cb58198824fa84ef1e6899547f47c04a33751ad70ec2c24e9febafa1d0e81",
+      "bytes": 5953
+    },
+    {
+      "path": "canonical-case/blueprints/A02_police_station.json",
+      "sha256": "8d418f2f8108ad9850ea229331aa1f0687d55671eb0a0ae29801e8b26477c8b7",
+      "bytes": 3966
+    },
+    {
+      "path": "canonical-case/blueprints/A03_labs.json",
+      "sha256": "7470d42826339538a634e2d93b8bc95a6fe2a66c500f82235232f3abf0bf07c1",
+      "bytes": 3504
+    },
+    {
+      "path": "canonical-case/blueprints/A04_offices.json",
+      "sha256": "7ef8c51d0068263aa33fdecffa1a4615f150c907b2465b13ce6f8940bd4d15cd",
+      "bytes": 3819
+    },
+    {
+      "path": "canonical-case/blueprints/A05_auditorium.json",
+      "sha256": "1eac3968a304428aafd153fdd8b826a87b596e09cabe6ea40bf51b0a504f96bb",
+      "bytes": 3535
+    },
+    {
+      "path": "canonical-case/blueprints/A06_school.json",
+      "sha256": "2000a8bac1471932501eeddc40bf0c903b4313c7f124ee9fe7c05be50db065b6",
+      "bytes": 3976
+    },
+    {
+      "path": "canonical-case/blueprints/A07_cafe.json",
+      "sha256": "17711db380fba484fa08b78c6770f16d587f8981a0abfd51b7797d2094c1c7f6",
+      "bytes": 3326
+    },
+    {
+      "path": "dependencies/components/InteriorFurnishings.tsx",
+      "sha256": "ddd785a55ed0e766f4cb7a5a82abfd2cedbb0277ac7463cf7ad6851996422b64",
+      "bytes": 39681
+    },
+    {
+      "path": "dependencies/components/InteriorScene.tsx",
+      "sha256": "20e9973b194a4792127730122dfa89424540b2551aeb855da4f6d93dc07bccc5",
+      "bytes": 7993
+    },
+    {
+      "path": "evidence/campusRegistry.ts",
+      "sha256": "55d2b62a30cb3076b4da6c70706c060679de5f5042b0dd136fedb3328be15cca",
+      "bytes": 19966
+    },
+    {
+      "path": "evidence/interiorFurnishings.ts",
+      "sha256": "b4fe651958aeba3c0399ca7389b87cf9742102d414615f8f08c3bba624e9f385",
+      "bytes": 9652
+    },
+    {
+      "path": "evidence/interiorRegistry.ts",
+      "sha256": "d8a4eadfefce6c34fa045f10c4ffac5b544e4cad0b79b1bc4da31fbb177d8cd0",
+      "bytes": 7646
+    },
+    {
+      "path": "hints/hintRegistry.ts",
+      "sha256": "1260215a817c667bff948d11552393e1c63a71be1789503ea7dc01918caf204b",
+      "bytes": 6756
+    },
+    {
+      "path": "mathematical-model/collision.ts",
+      "sha256": "032a7def786034ac0410cb7810d7fc2b5d2c1b905ec9f041d5e599ffc79fe99f",
+      "bytes": 10783
+    },
+    {
+      "path": "mathematical-model/spatialAnalysis.ts",
+      "sha256": "2c7c44b7b0f9ada628a0e82d4ce3a360b568f77234ef61c1abc67ae32393e922",
+      "bytes": 85648
+    },
+    {
+      "path": "npc-runtime/npcPopulationTest.ts",
+      "sha256": "08ecdb009ecc6ac946f57eed33cb16d7b874c3ceccf66936e26ade973bcf1ec2",
+      "bytes": 7427
+    },
+    {
+      "path": "witnesses/populationRegistry.ts",
+      "sha256": "7ccf741c6c1896147647ddf5b77a680a34ea855a98f8c6564316feeb4d74b86c",
+      "bytes": 69239
+    },
+    {
+      "path": "witnesses/populationTypes.ts",
+      "sha256": "a850e8aa17b32dd711a4ee23ffd8f89e37c8e32546538c34caf81d64b22c2a3d",
+      "bytes": 7738
+    }
+  ]
+}

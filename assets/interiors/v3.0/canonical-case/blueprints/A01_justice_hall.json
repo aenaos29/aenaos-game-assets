@@ -1,0 +1,112 @@
+{
+  "schema": "aenaos-interior-blueprint-v3.0",
+  "version": "3.0",
+  "building": "A01",
+  "name": "Aetheria Justice Hall",
+  "units": "m",
+  "axes": "Y up, +Z entrance",
+  "footprint": [26, 20],
+  "previousFootprint": [26, 20],
+  "interiorHeight": 4.2,
+  "wallStyle": {
+    "color": "#3276ae",
+    "logicalThickness": 0,
+    "opaqueBaseHeight": 0.2,
+    "upperOpacity": 0.15,
+    "collisionIndependent": true,
+    "wallDecorDepth": 0.05
+  },
+  "placeholderStyle": {
+    "color": "#E53935",
+    "opacity": 0.68
+  },
+  "player": {
+    "width": 0.6,
+    "clearance": 0.1,
+    "minIntendedPassage": 0.8
+  },
+  "mainEntrance": {
+    "centerXZ": [0, 10],
+    "width": 2.4
+  },
+  "spawnXZ": [0, 9.0],
+  "protectedCorridor": {
+    "boundsXZ": [-2.0, -3.0, 2.0, 10]
+  },
+  "protectedRoutes": [
+    {
+      "id": "A01_ROUTE_MAIN",
+      "label": "Main Entrance through Bar Gate to Courtroom Well",
+      "waypoints": [[0, 9.0], [0, -1.8]],
+      "minWidth": 2.2
+    },
+    {
+      "id": "A01_ROUTE_WELL_CROSS",
+      "label": "Courtroom Well Lateral Circulation",
+      "waypoints": [[-7.2, 2.2], [7.2, 2.2]],
+      "minWidth": 1.6
+    },
+    {
+      "id": "A01_ROUTE_CHAMBERS",
+      "label": "Well to Judicial Chambers (North of Jury Box)",
+      "waypoints": [[0, -1.8], [-2.2, -1.8], [-2.2, -4.1], [-10.25, -4.1], [-10.25, -6.5]],
+      "minWidth": 1.4
+    },
+    {
+      "id": "A01_ROUTE_LOUNGE",
+      "label": "Well to Witness & Jury Lounge",
+      "waypoints": [[0, -1.8], [2.2, -1.8], [2.2, -3.4], [10.25, -3.4], [10.25, -6.5]],
+      "minWidth": 1.4
+    }
+  ],
+  "walls": [
+    [-13, -10, 13, -10],
+    [-13, -10, -13, 10],
+    [13, -10, 13, 10],
+    [-13, 10, -1.2, 10],
+    [1.2, 10, 13, 10],
+    [-7.5, -10, -7.5, -5],
+    [-13, -5, -11.05, -5],
+    [-9.45, -5, -7.5, -5],
+    [7.5, -10, 7.5, -5],
+    [7.5, -5, 9.45, -5],
+    [11.05, -5, 13, -5]
+  ],
+  "rooms": [
+    {"id": "R1", "name": "Judicial Chambers & Law Archive", "enclosed": true, "boundsXZ": [-13, -10, -7.5, -5], "accessTargetXZ": [-10.25, -6.5]},
+    {"id": "R2", "name": "Witness & Jury Lounge", "enclosed": true, "boundsXZ": [7.5, -10, 13, -5], "accessTargetXZ": [10.25, -6.5]},
+    {"id": "R3", "name": "Grand Courtroom Hall", "enclosed": false, "boundsXZ": [-13, -5, 13, 10], "accessTargetXZ": [0, 0]}
+  ],
+  "doors": [
+    {"room": "R1", "centerXZ": [-10.25, -5], "width": 1.6},
+    {"room": "R2", "centerXZ": [10.25, -5], "width": 1.6}
+  ],
+  "furnitureVolumes": [
+    {"id": "R1_F1_SHELF", "room": "R1", "kind": "shelving", "preset": "shelving_archive", "facingX": 1, "blocking": true, "boundsXYZ": [-12.6, 0, -9.95, -8.2, 2.0, -9.0]},
+    {"id": "R2_F1_SOFA", "room": "R2", "kind": "seating group", "preset": "lounge_sofa", "facingX": -1, "blocking": true, "boundsXYZ": [10.8, 0, -9.6, 12.7, 1.1, -6.6]},
+    {"id": "R3_F1_JUDGE", "room": "R3", "kind": "judicial bench", "preset": "judicial_bench", "facingX": 1, "blocking": true, "boundsXYZ": [-2.4, 0, -9.6, 2.4, 1.25, -7.2]},
+    {"id": "R3_F2_CLERK", "room": "R3", "kind": "workstation group", "preset": "clerk_desk", "facingX": 1, "blocking": true, "boundsXYZ": [-6.1, 0, -8.4, -3.9, 1.05, -6.2]},
+    {"id": "R3_F3_WITNESS", "room": "R3", "kind": "witness stand", "preset": "witness_stand", "facingX": -1, "blocking": true, "boundsXYZ": [3.9, 0, -8.4, 5.9, 1.15, -6.2]},
+    {"id": "R3_F4_EVIDENCE_PODIUM", "room": "R3", "kind": "evidence lectern", "preset": "evidence_lectern", "facingX": 1, "blocking": true, "boundsXYZ": [-1.0, 0, -4.4, 1.0, 1.1, -3.2]},
+    {"id": "R3_F5_JURY_BOX", "room": "R3", "kind": "jury seating", "preset": "jury_box_9", "facingX": 1, "blocking": true, "boundsXYZ": [-12.6, 0, -3.2, -8.8, 1.05, 2.2]},
+    {"id": "R3_F6_PLAINTIFF_TABLE", "room": "R3", "kind": "counsel table", "preset": "counsel_table", "facingX": 1, "blocking": true, "boundsXYZ": [-5.8, 0, -1.3, -3.2, 1.1, 1.0]},
+    {"id": "R3_F7_DEFENSE_TABLE", "room": "R3", "kind": "counsel table", "preset": "counsel_table", "facingX": -1, "blocking": true, "boundsXYZ": [3.2, 0, -1.3, 5.8, 1.1, 1.0]},
+    {"id": "R3_F8_EXHIBIT_CART", "room": "R3", "kind": "workstation group", "preset": "compute_station", "facingX": -1, "blocking": true, "boundsXYZ": [10.4, 0, -2.2, 12.6, 1.1, 1.6]},
+    {"id": "R3_F9_BAR_WEST", "room": "R3", "kind": "bar partition", "preset": "bar_rail", "facingX": 1, "blocking": true, "boundsXYZ": [-12.6, 0, 3.4, -1.6, 0.95, 3.8]},
+    {"id": "R3_F10_BAR_EAST", "room": "R3", "kind": "bar partition", "preset": "bar_rail", "facingX": -1, "blocking": true, "boundsXYZ": [1.6, 0, 3.4, 12.6, 0.95, 3.8]},
+    {"id": "R3_F11_GALLERY_WN", "room": "R3", "kind": "gallery seating", "preset": "gallery_bench", "facingX": 1, "blocking": true, "boundsXYZ": [-10.4, 0, 5.0, -3.2, 0.95, 6.2]},
+    {"id": "R3_F12_GALLERY_WS", "room": "R3", "kind": "gallery seating", "preset": "gallery_bench", "facingX": 1, "blocking": true, "boundsXYZ": [-10.4, 0, 7.4, -3.2, 0.95, 8.6]},
+    {"id": "R3_F13_GALLERY_EN", "room": "R3", "kind": "gallery seating", "preset": "gallery_bench", "facingX": -1, "blocking": true, "boundsXYZ": [3.2, 0, 5.0, 10.4, 0.95, 6.2]},
+    {"id": "R3_F14_GALLERY_ES", "room": "R3", "kind": "gallery seating", "preset": "gallery_bench", "facingX": -1, "blocking": true, "boundsXYZ": [3.2, 0, 7.4, 10.4, 0.95, 8.6]}
+  ],
+  "wallDecorations": [
+    {"id": "R1_D1", "room": "R1", "blocking": false, "boundsXYZ": [-13, 1.5, -7.8, -12.95, 2.2, -6.8]},
+    {"id": "R2_D1", "room": "R2", "blocking": false, "boundsXYZ": [12.95, 1.5, -7.8, 13, 2.2, -6.8]},
+    {"id": "R3_D1", "room": "R3", "blocking": false, "boundsXYZ": [-13, 1.5, -1.0, -12.95, 2.2, 0.0]},
+    {"id": "R3_D2", "room": "R3", "blocking": false, "boundsXYZ": [12.95, 1.5, -1.0, 13, 2.2, 0.0]},
+    {"id": "R3_D3", "room": "R3", "blocking": false, "boundsXYZ": [-13, 1.5, 6.3, -12.95, 2.2, 7.3]},
+    {"id": "R3_D4", "room": "R3", "blocking": false, "boundsXYZ": [12.95, 1.5, 6.3, 13, 2.2, 7.3]}
+  ],
+  "floorDecorations": [],
+  "npcZones": []
+}

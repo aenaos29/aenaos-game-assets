@@ -1,0 +1,90 @@
+{
+  "schema": "aenaos-interior-blueprint-v3.0",
+  "version": "3.0",
+  "building": "A05",
+  "name": "Aetheria Auditorium",
+  "units": "m",
+  "axes": "Y up, +Z entrance",
+  "footprint": [24, 18],
+  "previousFootprint": [24, 18],
+  "interiorHeight": 3.6,
+  "wallStyle": {
+    "color": "#3276ae",
+    "logicalThickness": 0,
+    "opaqueBaseHeight": 0.2,
+    "upperOpacity": 0.15,
+    "collisionIndependent": true,
+    "wallDecorDepth": 0.05
+  },
+  "placeholderStyle": {
+    "color": "#E53935",
+    "opacity": 0.68
+  },
+  "player": {
+    "width": 0.6,
+    "clearance": 0.1,
+    "minIntendedPassage": 0.8
+  },
+  "mainEntrance": {
+    "centerXZ": [0, 9],
+    "width": 2.2
+  },
+  "spawnXZ": [0, 8.0],
+  "protectedCorridor": {
+    "boundsXZ": [-2.2, -3.5, 2.2, 9]
+  },
+  "protectedRoutes": [
+    {
+      "id": "A05_ROUTE_AISLE",
+      "label": "Grand Center Aisle (Entrance to Stage)",
+      "waypoints": [[0, 8.0], [0, -3.4]],
+      "minWidth": 2.2
+    },
+    {
+      "id": "A05_ROUTE_WEST",
+      "label": "West Lobby to Green Room",
+      "waypoints": [[0, 4.8], [-9.0, 4.8], [-9.0, -5.2]],
+      "minWidth": 1.4
+    },
+    {
+      "id": "A05_ROUTE_EAST",
+      "label": "East Side Aisle to AV Control",
+      "waypoints": [[0, 4.8], [8.1, 4.8], [8.1, -5.0]],
+      "minWidth": 1.5
+    }
+  ],
+  "walls": [
+    [-12, -9, 12, -9],
+    [-12, -9, -12, 9],
+    [12, -9, 12, 9],
+    [-12, 9, -1.1, 9],
+    [1.1, 9, 12, 9],
+    [-6.0, -9, -6.0, -3.5],
+    [-12, -3.5, -9.8, -3.5],
+    [-8.2, -3.5, -6.0, -3.5]
+  ],
+  "rooms": [
+    {"id": "R1", "name": "Backstage Green Room", "enclosed": true, "boundsXZ": [-12, -9, -6.0, -3.5], "accessTargetXZ": [-9.0, -5.5]},
+    {"id": "R2", "name": "Grand Auditorium Hall", "enclosed": false, "boundsXZ": [-6.0, -9, 12, 9], "accessTargetXZ": [0, 0]}
+  ],
+  "doors": [
+    {"room": "R1", "centerXZ": [-9.0, -3.5], "width": 1.6}
+  ],
+  "furnitureVolumes": [
+    {"id": "R1_F1", "room": "R1", "kind": "seating group", "preset": "lounge_sofa", "facingX": 1, "blocking": true, "boundsXYZ": [-11.8, 0, -8.5, -9.8, 1.2, -5.5]},
+    {"id": "R2_F1", "room": "R2", "kind": "stage platform", "preset": "stage_platform", "facingX": 1, "blocking": true, "boundsXYZ": [-4.0, 0, -8.7, 5.2, 1.2, -4.8]},
+    {"id": "R2_F2", "room": "R2", "kind": "workstation group", "preset": "control_console", "facingX": -1, "blocking": true, "boundsXYZ": [9.6, 0, -8.4, 11.7, 1.2, -5.2]},
+    {"id": "R2_F3", "room": "R2", "kind": "seating group", "preset": "auditorium_seating", "facingX": 1, "blocking": true, "boundsXYZ": [-6.4, 0, -2.0, -3.6, 1.2, 3.0]},
+    {"id": "R2_F4", "room": "R2", "kind": "seating group", "preset": "auditorium_seating", "facingX": -1, "blocking": true, "boundsXYZ": [3.6, 0, -2.0, 6.4, 1.2, 3.0]},
+    {"id": "R2_F5", "room": "R2", "kind": "seating group", "preset": "waiting_bench", "facingX": 1, "blocking": true, "boundsXYZ": [-11.4, 0, 5.6, -9.4, 1.2, 8.6]},
+    {"id": "R2_F6", "room": "R2", "kind": "seating group", "preset": "lounge_sofa", "facingX": -1, "blocking": true, "boundsXYZ": [9.6, 0, 5.8, 11.6, 1.2, 8.6]}
+  ],
+  "wallDecorations": [
+    {"id": "R1_D1", "room": "R1", "blocking": false, "boundsXYZ": [-12, 1.4, -7.5, -11.95, 2.1, -6.5]},
+    {"id": "R2_D1", "room": "R2", "blocking": false, "boundsXYZ": [11.95, 1.4, -7.2, 12, 2.1, -6.2]},
+    {"id": "R2_D2", "room": "R2", "blocking": false, "boundsXYZ": [-12, 1.4, 0.2, -11.95, 2.1, 1.2]},
+    {"id": "R2_D3", "room": "R2", "blocking": false, "boundsXYZ": [11.95, 1.4, 0.2, 12, 2.1, 1.2]}
+  ],
+  "floorDecorations": [],
+  "npcZones": []
+}
